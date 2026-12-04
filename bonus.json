@@ -1,7 +1,7 @@
 {
   "week": "30–6 dec 2026",
   "source": "PrijsProfeet",
-  "fetched": "2026-12-03",
+  "fetched": "2026-12-04",
   "note": "Folder/actie, automatisch. Geen kassaprijs.",
   "ah": {
     "gehakt": {
@@ -12,11 +12,18 @@
       "until": "2026-12-06"
     },
     "pasta": {
-      "was": 249,
-      "now": 125,
+      "was": 359,
+      "now": 179,
       "deal": "1 + 1 gratis",
-      "name": "AH Spaghetti all' uovo",
-      "until": "2026-12-06"
+      "name": "Honig Basis macaroni & spaghetti voordeel",
+      "until": "2026-12-13"
+    },
+    "kip": {
+      "was": 449,
+      "now": 399,
+      "deal": "VOOR 3.99",
+      "name": "AH Scharrel kipfilet 2 stuks",
+      "until": "2026-12-13"
     },
     "kaas": {
       "was": 299,
@@ -53,6 +60,13 @@
       "name": "Hak Spinazie",
       "until": "2026-12-06"
     },
+    "brood": {
+      "was": 269,
+      "now": 175,
+      "deal": "2 voor 3.49",
+      "name": "AH Vloerbrood volkoren heel",
+      "until": "2026-12-13"
+    },
     "paprika": {
       "was": 259,
       "now": 200,
@@ -82,18 +96,18 @@
       "until": "2026-12-06"
     },
     "hagelslag": {
-      "was": 299,
-      "now": 250,
-      "deal": "2 voor 5.00",
-      "name": "AH Pindakaashagelslag kruidnoten",
-      "until": "2026-12-06"
+      "was": 499,
+      "now": 333,
+      "deal": "2 + 1 gratis",
+      "name": "Venz XXL hagelslag melk",
+      "until": "2026-12-13"
     },
     "fruit": {
-      "was": 199,
-      "now": 175,
-      "deal": "2 voor 3.50",
-      "name": "Chiquita Ready to eat bananen",
-      "until": "2026-12-06"
+      "was": 269,
+      "now": 179,
+      "deal": "2 + 1 gratis",
+      "name": "Venz Bananen split banaansmaak",
+      "until": "2026-12-13"
     },
     "zalm": {
       "was": 329,
@@ -103,11 +117,11 @@
       "until": "2026-12-06"
     },
     "komkommer": {
-      "was": 239,
-      "now": 167,
-      "deal": "3 voor 5.00",
-      "name": "AH Komkommer met partydip",
-      "until": "2026-12-06"
+      "was": 299,
+      "now": 190,
+      "deal": "2 voor 3.79",
+      "name": "Philadelphia Feta komkommer",
+      "until": "2026-12-13"
     },
     "champignon": {
       "was": 229,
@@ -186,21 +200,14 @@
       "now": 299,
       "deal": "OP=OP",
       "name": "Vogelpindakaas 2-pack",
-      "until": "2026-12-16"
+      "until": "2026-12-17"
     },
     "komkommer": {
-      "was": 159,
+      "was": 149,
       "now": 149,
       "deal": "OP=OP",
       "name": "Mini-komkommers",
       "until": "2026-12-13"
-    },
-    "champignon": {
-      "was": 249,
-      "now": 249,
-      "deal": "OP=OP",
-      "name": "Fruitcocktail, asperges of mini-champignons",
-      "until": "2026-12-03"
     }
   },
   "amazing_oriental": {
@@ -278,6 +285,13 @@
     }
   },
   "boons_markt": {
+    "gehakt": {
+      "was": 399,
+      "now": 350,
+      "deal": "multipack",
+      "name": "Angus burgers, hamburgers met spek en/of mager rundergehakt",
+      "until": "2026-12-13"
+    },
     "kip": {
       "was": 300,
       "now": 150,
@@ -285,12 +299,26 @@
       "name": "Kipfilet naturel, kalkoenfilet en/of kipfilet Italiaans",
       "until": "2026-12-06"
     },
+    "aardappel": {
+      "was": 399,
+      "now": 299,
+      "deal": "25% korting",
+      "name": "Hollandse kruimige aardappelen",
+      "until": "2026-12-13"
+    },
     "wortel": {
       "was": 129,
       "now": 100,
       "deal": "multipack",
       "name": "Geschrapte wortelen en/of wortel Julienne",
       "until": "2026-12-06"
+    },
+    "kaas": {
+      "was": 349,
+      "now": 175,
+      "deal": "multipack",
+      "name": "ALLE MELKAN GERASPTE KAAS",
+      "until": "2026-12-13"
     },
     "boter": {
       "was": 799,
@@ -943,6 +971,13 @@
     }
   },
   "mcd": {
+    "gehakt": {
+      "was": 399,
+      "now": 350,
+      "deal": "multipack",
+      "name": "Angus burgers, hamburgers met spek en/of mager rundergehakt",
+      "until": "2026-12-13"
+    },
     "kip": {
       "was": 300,
       "now": 150,
@@ -950,12 +985,26 @@
       "name": "Kipfilet naturel, kalkoenfilet en/of kipfilet Italiaans",
       "until": "2026-12-06"
     },
+    "aardappel": {
+      "was": 409,
+      "now": 299,
+      "deal": "27% korting",
+      "name": "Hollandse kruimige aardappelen",
+      "until": "2026-12-13"
+    },
     "wortel": {
       "was": 129,
       "now": 100,
       "deal": "multipack",
       "name": "Geschrapte wortelen en/of wortel Julienne",
       "until": "2026-12-06"
+    },
+    "kaas": {
+      "was": 355,
+      "now": 177,
+      "deal": "multipack",
+      "name": "ALLE MELKAN GERASPTE KAAS",
+      "until": "2026-12-13"
     },
     "boter": {
       "was": 799,
@@ -1114,7 +1163,7 @@
       "now": 600,
       "deal": "1+1",
       "name": "Lucovitaal Rode gist rijst",
-      "until": "2026-12-05"
+      "until": "2026-12-06"
     },
     "wraps": {
       "was": 599,
@@ -1131,10 +1180,10 @@
       "until": "2026-12-08"
     },
     "paprika": {
-      "was": 349,
-      "now": 175,
-      "deal": "1+1",
-      "name": "Hak Easy Eats pasta Paprika mascarpone",
+      "was": 529,
+      "now": 399,
+      "deal": "multipack",
+      "name": "Plus Sperzieboon-paprika saucijs kr",
       "until": "2026-12-08"
     },
     "ham": {
@@ -1166,10 +1215,10 @@
       "until": "2026-12-08"
     },
     "zalm": {
-      "was": 669,
-      "now": 399,
+      "was": 415,
+      "now": 225,
       "deal": "multipack",
-      "name": "Iglo Roerbaksensatie Tagliatelle met zalm",
+      "name": "Johma Zalm salade",
       "until": "2026-12-08"
     },
     "komkommer": {
@@ -1285,6 +1334,29 @@
       "deal": "1+1 gratis",
       "name": "Heinz Sandwich spread komkommer",
       "until": "2026-12-05"
+    }
+  },
+  "spar": {
+    "boter": {
+      "was": 238,
+      "now": 238,
+      "deal": "1+1",
+      "name": "SPAR roomboter appelflap, kersencarre of abrikozenhoef",
+      "until": "2026-12-16"
+    },
+    "wraps": {
+      "was": 495,
+      "now": 399,
+      "deal": "19% korting",
+      "name": "Alle SPAR Foodclub wraps",
+      "until": "2026-12-16"
+    },
+    "rookworst": {
+      "was": 449,
+      "now": 300,
+      "deal": "multipack",
+      "name": "alle Unox Gelderse of extra magere rookworst",
+      "until": "2026-12-16"
     }
   },
   "vomar": {

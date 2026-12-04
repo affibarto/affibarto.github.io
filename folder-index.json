@@ -1,7 +1,7 @@
 {
   "week": "30–6 dec 2026",
   "source": "PrijsProfeet",
-  "fetched": "2026-12-03",
+  "fetched": "2026-12-04",
   "stores": [
     {
       "id": "dirk",
@@ -106,7 +106,7 @@
       "n": "Boons Markt",
       "pp": "boons_markt",
       "file": "folder-boons_markt.json",
-      "count": 81
+      "count": 100
     },
     {
       "id": "coop",
@@ -134,7 +134,7 @@
       "n": "Mcd",
       "pp": "mcd",
       "file": "folder-mcd.json",
-      "count": 80
+      "count": 100
     },
     {
       "id": "nettorama",
@@ -149,6 +149,13 @@
       "pp": "poiesz",
       "file": "folder-poiesz.json",
       "count": 100
+    },
+    {
+      "id": "spar",
+      "n": "Spar",
+      "pp": "spar",
+      "file": "folder-spar.json",
+      "count": 32
     }
   ]
 }
