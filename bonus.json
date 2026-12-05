@@ -1,7 +1,7 @@
 {
   "week": "30–6 dec 2026",
   "source": "PrijsProfeet",
-  "fetched": "2026-12-04",
+  "fetched": "2026-12-05",
   "note": "Folder/actie, automatisch. Geen kassaprijs.",
   "ah": {
     "gehakt": {
@@ -19,10 +19,10 @@
       "until": "2026-12-13"
     },
     "kip": {
-      "was": 449,
-      "now": 399,
-      "deal": "VOOR 3.99",
-      "name": "AH Scharrel kipfilet 2 stuks",
+      "was": 339,
+      "now": 263,
+      "deal": "100 GRAM VOOR 2.39",
+      "name": "AH Scharrel flinterdunne kipfilet",
       "until": "2026-12-13"
     },
     "kaas": {
@@ -200,7 +200,7 @@
       "now": 299,
       "deal": "OP=OP",
       "name": "Vogelpindakaas 2-pack",
-      "until": "2026-12-17"
+      "until": "2026-12-18"
     },
     "komkommer": {
       "was": 149,
@@ -343,13 +343,6 @@
     }
   },
   "coop": {
-    "kip": {
-      "was": 1049,
-      "now": 750,
-      "deal": "28% korting",
-      "name": "Kipfilet",
-      "until": "2026-12-04"
-    },
     "aardappel": {
       "was": 149,
       "now": 125,
@@ -525,6 +518,13 @@
   },
   "delhaize": {},
   "dirk": {
+    "gehakt": {
+      "was": 399,
+      "now": 399,
+      "deal": "folder",
+      "name": "Actie rundergehakt",
+      "until": "2026-12-08"
+    },
     "pasta": {
       "was": 269,
       "now": 129,
@@ -593,6 +593,13 @@
       "now": 399,
       "deal": "20% korting",
       "name": "Fresh & easy Poke bowl zalm",
+      "until": "2026-12-08"
+    },
+    "komkommer": {
+      "was": 59,
+      "now": 59,
+      "deal": "folder",
+      "name": "Komkommer",
       "until": "2026-12-08"
     },
     "champignon": {
@@ -734,6 +741,13 @@
       "name": "Hak Wortelen extra fijn",
       "until": "2026-12-08"
     },
+    "kaas": {
+      "was": 249,
+      "now": 125,
+      "deal": "multipack",
+      "name": "Vergeer geraspte kaas",
+      "until": "2026-12-15"
+    },
     "boter": {
       "was": 319,
       "now": 249,
@@ -768,6 +782,13 @@
       "deal": "20% korting",
       "name": "Galbani Mozzarella di bufala",
       "until": "2026-12-08"
+    },
+    "rookworst": {
+      "was": 479,
+      "now": 240,
+      "deal": "multipack",
+      "name": "Verse slagersrookworst XL",
+      "until": "2026-12-15"
     },
     "beleg": {
       "was": 607,
@@ -849,7 +870,7 @@
       "until": "2026-12-29"
     },
     "rijst": {
-      "was": 165,
+      "was": 159,
       "now": 133,
       "deal": "3 voor 3,99",
       "name": "Smuldier Lam met Rijst Compleet 240 g",
@@ -1163,7 +1184,7 @@
       "now": 600,
       "deal": "1+1",
       "name": "Lucovitaal Rode gist rijst",
-      "until": "2026-12-06"
+      "until": "2026-12-07"
     },
     "wraps": {
       "was": 599,
