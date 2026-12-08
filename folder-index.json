@@ -1,7 +1,7 @@
 {
   "week": "7–13 dec 2026",
   "source": "PrijsProfeet",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-08",
   "stores": [
     {
       "id": "dirk",
@@ -121,6 +121,13 @@
       "pp": "dagwinkel",
       "file": "folder-dagwinkel.json",
       "count": 73
+    },
+    {
+      "id": "gewoon_coop",
+      "n": "Gewoon Coop",
+      "pp": "gewoon_coop",
+      "file": "folder-gewoon_coop.json",
+      "count": 76
     },
     {
       "id": "mcd",
