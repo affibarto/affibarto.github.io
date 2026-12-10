@@ -1,7 +1,7 @@
 {
   "week": "7–13 dec 2026",
   "source": "PrijsProfeet",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-10",
   "note": "Folder/actie, automatisch. Geen kassaprijs.",
   "ah": {
     "pasta": {
@@ -188,13 +188,6 @@
       "name": "Vogelpindakaas 2-pack",
       "until": "2026-12-18"
     },
-    "zalm": {
-      "was": 379,
-      "now": 179,
-      "deal": "-52%",
-      "name": "Gerookte Noorse zalm",
-      "until": "2026-12-20"
-    },
     "komkommer": {
       "was": 149,
       "now": 149,
@@ -320,13 +313,6 @@
       "deal": "32% korting",
       "name": "Aardappelen kruimig of vastkokend",
       "until": "2026-12-13"
-    },
-    "boter": {
-      "was": 99,
-      "now": 50,
-      "deal": "multipack",
-      "name": "Roomboter appelflap",
-      "until": "2026-12-09"
     },
     "spinazie": {
       "was": 129,
@@ -610,13 +596,6 @@
       "name": "Gerookte zalm",
       "until": "2026-12-15"
     },
-    "champignon": {
-      "was": 259,
-      "now": 259,
-      "deal": "folder",
-      "name": "Witte champignons",
-      "until": "2026-12-15"
-    },
     "linzen": {
       "was": 799,
       "now": 679,
@@ -706,10 +685,10 @@
       "until": "2026-12-15"
     },
     "paprika": {
-      "was": 125,
-      "now": 89,
-      "deal": "29% korting",
-      "name": "Tuc Crackers paprika smaak",
+      "was": 329,
+      "now": 200,
+      "deal": "multipack",
+      "name": "Duyvis Tijgernootjes bbq paprika",
       "until": "2026-12-15"
     },
     "rookworst": {
@@ -803,7 +782,7 @@
       "now": 300,
       "deal": "2 voor 6,00",
       "name": "Jumbo Verse Erwtensoep met Rookworst 500 g",
-      "until": "2026-12-29"
+      "until": "2027-01-05"
     },
     "beleg": {
       "was": 559,
@@ -824,14 +803,14 @@
       "now": 200,
       "deal": "3 voor 6,00",
       "name": "Jumbo's Groentespread & Dip Pittige Komkommer & Pinda met Sambal 150 g",
-      "until": "2026-12-29"
+      "until": "2027-01-05"
     },
     "champignon": {
       "was": 269,
       "now": 200,
       "deal": "5 voor 10,00",
       "name": "Jumbo Gourmetschotel champignons, paprika en prei 165 g",
-      "until": "2026-12-29"
+      "until": "2027-01-05"
     },
     "linzen": {
       "was": 329,
@@ -863,11 +842,25 @@
       "name": "Zwagerman Gelderse rookworst",
       "until": "2026-12-13"
     },
-    "zalm": {
-      "was": 999,
-      "now": 999,
+    "beleg": {
+      "was": 199,
+      "now": 199,
       "deal": "folder",
-      "name": "Nautica Gerookte zalm",
+      "name": "CALVÉ Pindakaas",
+      "until": "2026-12-20"
+    },
+    "hagelslag": {
+      "was": 99,
+      "now": 99,
+      "deal": "folder",
+      "name": "Muffin blauwe bes hagelslag",
+      "until": "2026-12-20"
+    },
+    "zalm": {
+      "was": 899,
+      "now": 899,
+      "deal": "folder",
+      "name": "Gerookte zalm",
       "until": "2026-12-13"
     }
   },
@@ -1015,14 +1008,14 @@
       "now": 200,
       "deal": "multipack",
       "name": "Plus Groene pesto",
-      "until": "2026-12-11"
+      "until": "2026-12-12"
     },
     "rijst": {
       "was": 1199,
       "now": 600,
       "deal": "1+1",
       "name": "Lucovitaal Rode gist rijst",
-      "until": "2026-12-11"
+      "until": "2026-12-12"
     },
     "spinazie": {
       "was": 375,
@@ -1043,7 +1036,7 @@
       "now": 200,
       "deal": "multipack",
       "name": "PLUS Puur van smaak Kleintje Achterham",
-      "until": "2026-12-11"
+      "until": "2026-12-12"
     },
     "mozzarella": {
       "was": 229,
