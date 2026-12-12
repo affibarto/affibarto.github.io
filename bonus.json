@@ -1,7 +1,7 @@
 {
   "week": "7–13 dec 2026",
   "source": "PrijsProfeet",
-  "fetched": "2026-12-11",
+  "fetched": "2026-12-12",
   "note": "Folder/actie, automatisch. Geen kassaprijs.",
   "ah": {
     "gehakt": {
@@ -209,6 +209,13 @@
       "name": "Rookworst",
       "until": "2026-12-20"
     },
+    "beleg": {
+      "was": 299,
+      "now": 299,
+      "deal": "OP=OP",
+      "name": "Vogelpindakaas 2-pack",
+      "until": "2026-12-18"
+    },
     "komkommer": {
       "was": 149,
       "now": 149,
@@ -355,13 +362,6 @@
       "deal": "29% korting",
       "name": "Bami/nasi of macaroni/spaghetti groentepakket",
       "until": "2026-12-20"
-    },
-    "kip": {
-      "was": 1049,
-      "now": 750,
-      "deal": "28% korting",
-      "name": "Kipfilet",
-      "until": "2026-12-11"
     },
     "aardappel": {
       "was": 439,
@@ -545,12 +545,19 @@
       "name": "Daily Chef Spaghetti",
       "until": "2026-12-15"
     },
+    "ui": {
+      "was": 99,
+      "now": 89,
+      "deal": "10% korting",
+      "name": "Bio+ Bio gele uien",
+      "until": "2026-12-22"
+    },
     "rijst": {
-      "was": 209,
-      "now": 99,
-      "deal": "53% korting",
-      "name": "Basmati rijst extra lang",
-      "until": "2026-12-15"
+      "was": 249,
+      "now": 89,
+      "deal": "64% korting",
+      "name": "Lassie Rijst poke bowl",
+      "until": "2026-12-22"
     },
     "ham": {
       "was": 169,
@@ -579,6 +586,13 @@
       "deal": "45% korting",
       "name": "Gourmet Gold mousse met zalm",
       "until": "2026-12-15"
+    },
+    "komkommer": {
+      "was": 285,
+      "now": 149,
+      "deal": "48% korting",
+      "name": "Philadelphia Roomkaas feta & komkommer",
+      "until": "2026-12-22"
     },
     "lasagne": {
       "was": 178,
@@ -762,10 +776,10 @@
       "until": "2026-12-15"
     },
     "paprika": {
-      "was": 329,
-      "now": 200,
-      "deal": "multipack",
-      "name": "Duyvis Tijgernootjes bbq paprika",
+      "was": 125,
+      "now": 89,
+      "deal": "29% korting",
+      "name": "Tuc Crackers paprika smaak",
       "until": "2026-12-15"
     },
     "rookworst": {
@@ -813,10 +827,10 @@
       "until": "2026-12-13"
     },
     "boter": {
-      "was": 349,
-      "now": 175,
+      "was": 309,
+      "now": 154,
       "deal": "1+1 gratis",
-      "name": "Roomboter amandelstaaf 275g",
+      "name": "Jumbo Speculaas Reepjes Roomboter 270 g",
       "until": "2026-12-20"
     },
     "pesto": {
@@ -824,7 +838,7 @@
       "now": 225,
       "deal": "2 voor 4,50",
       "name": "Jumbo Groene Pesto Salade 200 g",
-      "until": "2026-12-29"
+      "until": "2027-01-05"
     },
     "rijst": {
       "was": 549,
@@ -869,10 +883,10 @@
       "until": "2027-01-05"
     },
     "beleg": {
-      "was": 729,
-      "now": 486,
+      "was": 719,
+      "now": 479,
       "deal": "2+1 gratis",
-      "name": "Calve Pindakaas Stukjes Pinda 1000 g",
+      "name": "Calvé Pindakaas Regular 1 kg",
       "until": "2026-12-20"
     },
     "hagelslag": {
@@ -1134,14 +1148,14 @@
       "now": 200,
       "deal": "multipack",
       "name": "Plus Groene pesto",
-      "until": "2026-12-13"
+      "until": "2026-12-14"
     },
     "rijst": {
       "was": 1199,
       "now": 600,
       "deal": "1+1",
       "name": "Lucovitaal Rode gist rijst",
-      "until": "2026-12-13"
+      "until": "2026-12-14"
     },
     "spinazie": {
       "was": 375,
@@ -1162,7 +1176,7 @@
       "now": 200,
       "deal": "multipack",
       "name": "PLUS Puur van smaak Kleintje Achterham",
-      "until": "2026-12-13"
+      "until": "2026-12-14"
     },
     "mozzarella": {
       "was": 229,
