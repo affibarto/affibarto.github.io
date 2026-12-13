@@ -1,7 +1,7 @@
 {
   "week": "7–13 dec 2026",
   "source": "PrijsProfeet",
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-13",
   "note": "Folder/actie, automatisch. Geen kassaprijs.",
   "ah": {
     "gehakt": {
@@ -437,6 +437,13 @@
     }
   },
   "dekamarkt": {
+    "gehakt": {
+      "was": 533,
+      "now": 533,
+      "deal": "500 gram 4,99",
+      "name": "DekaVers Rundergehakt",
+      "until": "2026-12-21"
+    },
     "pasta": {
       "was": 245,
       "now": 123,
@@ -452,10 +459,10 @@
       "until": "2026-12-14"
     },
     "kip": {
-      "was": 949,
-      "now": 749,
-      "deal": "per stuk 7,49",
-      "name": "Roosterz & Co Kipfilet roasted",
+      "was": 389,
+      "now": 199,
+      "deal": "125 gram 1,99",
+      "name": "DekaVers Roasted kipfilet",
       "until": "2026-12-14"
     },
     "aardappel": {
@@ -465,6 +472,13 @@
       "name": "Kruimige aardappelen",
       "until": "2026-12-14"
     },
+    "wortel": {
+      "was": 195,
+      "now": 97,
+      "deal": "2+2 GRATIS",
+      "name": "Hak Wortelen extra fijn",
+      "until": "2026-12-21"
+    },
     "boter": {
       "was": 499,
       "now": 399,
@@ -473,18 +487,18 @@
       "until": "2026-12-14"
     },
     "rijst": {
-      "was": 155,
+      "was": 255,
       "now": 99,
-      "deal": "per stuk 0,99",
-      "name": "Olvarit 6+ Maanden Wortel Kip Rijst",
-      "until": "2026-12-14"
+      "deal": "2 voor 1,99",
+      "name": "Lassie Rijst poke bowl",
+      "until": "2026-12-21"
     },
     "spinazie": {
-      "was": 379,
-      "now": 225,
-      "deal": "2 voor 4,49",
-      "name": "Vivera Spinazie kaas filet 2 stuks",
-      "until": "2026-12-14"
+      "was": 345,
+      "now": 173,
+      "deal": "2+2 GRATIS",
+      "name": "Hak Spinazie",
+      "until": "2026-12-21"
     },
     "paprika": {
       "was": 299,
@@ -507,6 +521,13 @@
       "name": "Granarolo Mozzarella maxi",
       "until": "2026-12-14"
     },
+    "rookworst": {
+      "was": 569,
+      "now": 449,
+      "deal": "per stuk 4,49",
+      "name": "Deka's keuken Boerenkoolstamppot met rookworst",
+      "until": "2026-12-21"
+    },
     "beleg": {
       "was": 295,
       "now": 199,
@@ -514,11 +535,25 @@
       "name": "Bio+ 100% pindakaas met stukjes",
       "until": "2026-12-14"
     },
+    "hagelslag": {
+      "was": 395,
+      "now": 296,
+      "deal": "2e halve PRIJS",
+      "name": "Venz Hagelslag puur",
+      "until": "2026-12-21"
+    },
     "zalm": {
       "was": 155,
       "now": 99,
       "deal": "per stuk 0,99",
       "name": "Olvarit Pasta-spinazie-zalm 8+ Maanden",
+      "until": "2026-12-14"
+    },
+    "linzen": {
+      "was": 179,
+      "now": 99,
+      "deal": "per stuk 0,99",
+      "name": "Olvarit 15+ Maanden stoofpot zoete aardap. linzen",
       "until": "2026-12-14"
     },
     "lasagne": {
@@ -740,6 +775,13 @@
       "name": "Zandvliet Gerookte kipfilet",
       "until": "2026-12-15"
     },
+    "aardappel": {
+      "was": 125,
+      "now": 99,
+      "deal": "21% korting",
+      "name": "Kruimige of vastkokende aardappelen",
+      "until": "2026-12-22"
+    },
     "kaas": {
       "was": 256,
       "now": 128,
@@ -782,6 +824,20 @@
       "name": "Tuc Crackers paprika smaak",
       "until": "2026-12-15"
     },
+    "ham": {
+      "was": 320,
+      "now": 199,
+      "deal": "38% korting",
+      "name": "Bourgondische slagersachterham",
+      "until": "2026-12-22"
+    },
+    "mozzarella": {
+      "was": 259,
+      "now": 249,
+      "deal": "4% korting",
+      "name": "Galbani mozzarella, gorgonzola of mascarpone",
+      "until": "2026-12-22"
+    },
     "rookworst": {
       "was": 479,
       "now": 240,
@@ -795,6 +851,13 @@
       "deal": "multipack",
       "name": "Vitakraft Liquid Snack met zalm en omega 3",
       "until": "2026-12-15"
+    },
+    "champignon": {
+      "was": 215,
+      "now": 179,
+      "deal": "17% korting",
+      "name": "Gesneden kastanjechampignons",
+      "until": "2026-12-22"
     },
     "lasagne": {
       "was": 252,
@@ -883,11 +946,11 @@
       "until": "2027-01-05"
     },
     "beleg": {
-      "was": 719,
-      "now": 479,
-      "deal": "2+1 gratis",
-      "name": "Calvé Pindakaas Regular 1 kg",
-      "until": "2026-12-20"
+      "was": 569,
+      "now": 426,
+      "deal": "25% korting",
+      "name": "Jumbo's 100% Pindakaas Stukjes Pinda 1 kg",
+      "until": "2026-12-13"
     },
     "hagelslag": {
       "was": 649,
@@ -1148,14 +1211,14 @@
       "now": 200,
       "deal": "multipack",
       "name": "Plus Groene pesto",
-      "until": "2026-12-14"
+      "until": "2026-12-15"
     },
     "rijst": {
       "was": 1199,
       "now": 600,
       "deal": "1+1",
       "name": "Lucovitaal Rode gist rijst",
-      "until": "2026-12-14"
+      "until": "2026-12-15"
     },
     "spinazie": {
       "was": 375,
@@ -1176,7 +1239,7 @@
       "now": 200,
       "deal": "multipack",
       "name": "PLUS Puur van smaak Kleintje Achterham",
-      "until": "2026-12-14"
+      "until": "2026-12-15"
     },
     "mozzarella": {
       "was": 229,
@@ -1222,75 +1285,117 @@
     }
   },
   "poiesz": {
+    "gehakt": {
+      "was": 649,
+      "now": 500,
+      "deal": "aanbieding",
+      "name": "Rundergehakt",
+      "until": "2026-12-19"
+    },
     "pasta": {
-      "was": 260,
-      "now": 130,
-      "deal": "1+1 gratis",
-      "name": "Daily Chef Verse Spaghetti",
-      "until": "2026-12-12"
+      "was": 210,
+      "now": 150,
+      "deal": "2 voor 3.00",
+      "name": "Honig basis voor Macaroni en Spaghetti",
+      "until": "2026-12-19"
+    },
+    "tomaat": {
+      "was": 312,
+      "now": 100,
+      "deal": "aanbieding",
+      "name": "Heinz Tomatenblokjes Biologisch",
+      "until": "2026-12-19"
+    },
+    "melk": {
+      "was": 357,
+      "now": 250,
+      "deal": "30% korting: 2.50",
+      "name": "Campina Langlekker Halfvolle Melk Multipack",
+      "until": "2026-12-19"
+    },
+    "kip": {
+      "was": 1039,
+      "now": 899,
+      "deal": "aanbieding",
+      "name": "Kipfilet 4/5 stuks",
+      "until": "2026-12-19"
     },
     "aardappel": {
-      "was": 399,
-      "now": 200,
-      "deal": "1+1 gratis",
+      "was": 139,
+      "now": 100,
+      "deal": "aanbieding",
       "name": "Aardappelen Kruimig",
-      "until": "2026-12-12"
+      "until": "2026-12-19"
     },
     "boter": {
-      "was": 219,
-      "now": 109,
+      "was": 418,
+      "now": 209,
       "deal": "1+1 gratis",
-      "name": "G'woon roomboter krakelingen",
-      "until": "2026-12-12"
+      "name": "Den Eelder gekarnde roomboter ongezouten",
+      "until": "2026-12-19"
     },
-    "yoghurt": {
-      "was": 249,
-      "now": 125,
-      "deal": "1+1 gratis",
-      "name": "Alpro Variatie op yoghurt Naturel Zonder Suiker",
-      "until": "2026-12-12"
+    "rijst": {
+      "was": 229,
+      "now": 153,
+      "deal": "2+1 gratis",
+      "name": "Rodi Lam - Rijst",
+      "until": "2026-12-19"
     },
-    "pesto": {
-      "was": 300,
-      "now": 150,
-      "deal": "1+1 gratis",
-      "name": "Daily Chef Pastasaus groene pesto",
-      "until": "2026-12-12"
+    "wraps": {
+      "was": 299,
+      "now": 224,
+      "deal": "2e halve prijs",
+      "name": "Santa Maria Tortilla Wraps Large",
+      "until": "2026-12-19"
     },
     "spinazie": {
-      "was": 379,
-      "now": 190,
+      "was": 369,
+      "now": 184,
       "deal": "1+1 gratis",
-      "name": "Vivera spinazie kaas filet",
-      "until": "2026-12-12"
+      "name": "Hak Spinazie",
+      "until": "2026-12-19"
+    },
+    "brood": {
+      "was": 349,
+      "now": 250,
+      "deal": "aanbieding",
+      "name": "Lodewijker vloerbrood spelt",
+      "until": "2026-12-19"
+    },
+    "mozzarella": {
+      "was": 273,
+      "now": 136,
+      "deal": "1+1 gratis",
+      "name": "Knorr Spaghetteria Pomodoro Mozzarella",
+      "until": "2026-12-19"
     },
     "rookworst": {
-      "was": 429,
-      "now": 429,
-      "deal": "2 voor",
-      "name": "Unox Gelderse Rookworst",
-      "until": "2026-12-12"
+      "was": 550,
+      "now": 400,
+      "deal": "2 voor 8.00",
+      "name": "Noordertrots zuurkool met rookworst",
+      "until": "2026-12-19"
+    },
+    "beleg": {
+      "was": 387,
+      "now": 194,
+      "deal": "1+1 gratis",
+      "name": "Flower Farm Pindakaas met stukjes Pinda",
+      "until": "2026-12-19"
     },
     "zalm": {
-      "was": 679,
-      "now": 375,
-      "deal": "2 voor 7.50",
-      "name": "Fitmeals Zalm Teriyaki Noodles",
-      "until": "2026-12-12"
+      "was": 419,
+      "now": 200,
+      "deal": "2 voor 4.00",
+      "name": "Johma zalm salade",
+      "until": "2026-12-19"
     },
-    "champignon": {
-      "was": 200,
-      "now": 150,
+    "komkommer": {
+      "was": 420,
+      "now": 300,
       "deal": "aanbieding",
-      "name": "Gesneden Champignons",
-      "until": "2026-12-12"
-    },
-    "lasagne": {
-      "was": 260,
-      "now": 130,
-      "deal": "1+1 gratis",
-      "name": "Daily Chef Lasagnebladen",
-      "until": "2026-12-12"
+      "name": "Groene Salade Komkommer & Tomaat",
+      "until": "2026-12-19"
     }
   },
   "spar": {
@@ -1310,33 +1415,47 @@
     }
   },
   "vomar": {
-    "boter": {
-      "was": 245,
-      "now": 245,
-      "deal": "folder",
-      "name": "G'woon Roomboter Amandelstaaf",
-      "until": "2026-12-12"
+    "kip": {
+      "was": 949,
+      "now": 749,
+      "deal": "21% korting",
+      "name": "Roosterz Kipfilet, Kiphaasjes of Kipspiezen",
+      "until": "2026-12-19"
     },
-    "rijst": {
-      "was": 259,
-      "now": 199,
-      "deal": "limited",
-      "name": "Lassie Tover- of Zilvervliesrijst",
-      "until": "2026-12-12"
+    "boter": {
+      "was": 315,
+      "now": 157,
+      "deal": "multipack",
+      "name": "Tante Fanny Roomboter Croissantdeeg",
+      "until": "2026-12-19"
     },
     "spinazie": {
-      "was": 115,
-      "now": 75,
-      "deal": "multipack",
-      "name": "Börek Sticks Kip Sweet Chili of Spinazie Feta",
-      "until": "2026-12-12"
+      "was": 199,
+      "now": 169,
+      "deal": "15% korting",
+      "name": "Gewassen Spinazie",
+      "until": "2026-12-19"
     },
-    "rookworst": {
-      "was": 329,
-      "now": 249,
-      "deal": "24% korting",
-      "name": "Ambachtelijke Rookworst",
-      "until": "2026-12-12"
+    "ei": {
+      "was": 399,
+      "now": 399,
+      "deal": "folder",
+      "name": "Scharreleieren",
+      "until": "2026-12-16"
+    },
+    "fruit": {
+      "was": 99,
+      "now": 99,
+      "deal": "folder",
+      "name": "Bananen",
+      "until": "2026-12-17"
+    },
+    "zalm": {
+      "was": 599,
+      "now": 399,
+      "deal": "33% korting",
+      "name": "Gerookte Noorse Zalm",
+      "until": "2026-12-19"
     }
   }
 }
