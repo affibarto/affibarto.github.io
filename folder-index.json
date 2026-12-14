@@ -1,7 +1,7 @@
 {
-  "week": "7–13 dec 2026",
+  "week": "14–20 dec 2026",
   "source": "PrijsProfeet",
-  "fetched": "2026-12-13",
+  "fetched": "2026-12-14",
   "stores": [
     {
       "id": "dirk",
@@ -95,17 +95,17 @@
       "count": 100
     },
     {
-      "id": "boni",
-      "n": "Boni",
-      "pp": "boni",
-      "file": "folder-boni.json",
-      "count": 100
-    },
-    {
       "id": "boons_markt",
       "n": "Boons Markt",
       "pp": "boons_markt",
       "file": "folder-boons_markt.json",
+      "count": 88
+    },
+    {
+      "id": "coop",
+      "n": "Coop",
+      "pp": "coop",
+      "file": "folder-coop.json",
       "count": 100
     },
     {
@@ -113,21 +113,21 @@
       "n": "Dagwinkel",
       "pp": "dagwinkel",
       "file": "folder-dagwinkel.json",
-      "count": 73
+      "count": 74
     },
     {
       "id": "gewoon_coop",
       "n": "Gewoon Coop",
       "pp": "gewoon_coop",
       "file": "folder-gewoon_coop.json",
-      "count": 100
+      "count": 89
     },
     {
       "id": "mcd",
       "n": "Mcd",
       "pp": "mcd",
       "file": "folder-mcd.json",
-      "count": 100
+      "count": 87
     },
     {
       "id": "nettorama",
