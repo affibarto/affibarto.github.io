@@ -99,7 +99,7 @@
       "n": "Boons Markt",
       "pp": "boons_markt",
       "file": "folder-boons_markt.json",
-      "count": 88
+      "count": 90
     },
     {
       "id": "coop",
@@ -120,14 +120,14 @@
       "n": "Gewoon Coop",
       "pp": "gewoon_coop",
       "file": "folder-gewoon_coop.json",
-      "count": 89
+      "count": 90
     },
     {
       "id": "mcd",
       "n": "Mcd",
       "pp": "mcd",
       "file": "folder-mcd.json",
-      "count": 87
+      "count": 88
     },
     {
       "id": "nettorama",
