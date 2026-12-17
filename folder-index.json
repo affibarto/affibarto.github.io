@@ -1,7 +1,7 @@
 {
   "week": "14–20 dec 2026",
   "source": "PrijsProfeet",
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-17",
   "stores": [
     {
       "id": "dirk",
@@ -148,7 +148,7 @@
       "n": "Spar",
       "pp": "spar",
       "file": "folder-spar.json",
-      "count": 31
+      "count": 50
     }
   ]
 }

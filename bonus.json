@@ -1,7 +1,7 @@
 {
   "week": "14–20 dec 2026",
   "source": "PrijsProfeet",
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-17",
   "note": "Folder/actie, automatisch. Geen kassaprijs.",
   "ah": {
     "gehakt": {
@@ -191,7 +191,7 @@
     "champignon": {
       "was": 179,
       "now": 149,
-      "deal": "17% korting",
+      "deal": "-16%",
       "name": "Gesneden kastanjechampignons",
       "until": "2026-12-27"
     }
@@ -415,10 +415,10 @@
       "until": "2026-12-21"
     },
     "zalm": {
-      "was": 95,
-      "now": 63,
-      "deal": "2+1 GRATIS",
-      "name": "Sheba classics Paté zalm",
+      "was": 429,
+      "now": 215,
+      "deal": "1+1 GRATIS",
+      "name": "Gerookte zalm",
       "until": "2026-12-21"
     },
     "komkommer": {
@@ -520,7 +520,7 @@
     "beleg": {
       "was": 479,
       "now": 479,
-      "deal": "folder",
+      "deal": "1+1",
       "name": "Pindakaas",
       "until": "2026-12-27"
     },
@@ -634,10 +634,10 @@
       "until": "2026-12-27"
     },
     "paprika": {
-      "was": 299,
-      "now": 199,
-      "deal": "33% korting",
-      "name": "Rode puntpaprika",
+      "was": 329,
+      "now": 200,
+      "deal": "multipack",
+      "name": "Duyvis Tijgernootjes bbq paprika",
       "until": "2026-12-27"
     },
     "ham": {
@@ -696,7 +696,7 @@
       "now": 200,
       "deal": "5 voor 10,00",
       "name": "Jumbo Gourmet Mini Kipfilet 120 g",
-      "until": "2027-01-05"
+      "until": "2027-01-12"
     },
     "boter": {
       "was": 409,
@@ -724,7 +724,7 @@
       "now": 200,
       "deal": "5 voor 10,00",
       "name": "Jumbo Gourmetschotel champignons, paprika en prei 165 g",
-      "until": "2027-01-05"
+      "until": "2027-01-12"
     },
     "ham": {
       "was": 346,
@@ -787,7 +787,7 @@
       "now": 200,
       "deal": "5 voor 10,00",
       "name": "Jumbo Gourmetschotel champignons, paprika en prei 165 g",
-      "until": "2027-01-05"
+      "until": "2027-01-12"
     },
     "lasagne": {
       "was": 249,
@@ -964,14 +964,14 @@
       "now": 200,
       "deal": "multipack",
       "name": "Plus Groene pesto",
-      "until": "2026-12-18"
+      "until": "2026-12-19"
     },
     "rijst": {
       "was": 1199,
       "now": 600,
       "deal": "1+1",
       "name": "Lucovitaal Rode gist rijst",
-      "until": "2026-12-18"
+      "until": "2026-12-19"
     },
     "spinazie": {
       "was": 499,
@@ -981,11 +981,11 @@
       "until": "2026-12-22"
     },
     "paprika": {
-      "was": 229,
-      "now": 167,
+      "was": 269,
+      "now": 200,
       "deal": "multipack",
-      "name": "Plus Paprika krokantje",
-      "until": "2026-12-18"
+      "name": "Aviko Wavy Blends Paprika",
+      "until": "2026-12-22"
     },
     "ham": {
       "was": 369,
@@ -1152,22 +1152,43 @@
     }
   },
   "spar": {
-    "wraps": {
-      "was": 495,
-      "now": 399,
-      "deal": "19% korting",
-      "name": "Alle SPAR Foodclub wraps",
-      "until": "2026-12-16"
+    "boter": {
+      "was": 399,
+      "now": 349,
+      "deal": "13% korting",
+      "name": "Bakkershart luxe roomboter amandelstol",
+      "until": "2026-12-29"
     },
-    "rookworst": {
-      "was": 449,
-      "now": 300,
+    "paprika": {
+      "was": 249,
+      "now": 150,
       "deal": "multipack",
-      "name": "alle Unox Gelderse of extra magere rookworst",
-      "until": "2026-12-16"
+      "name": "snackkomkommer, -tomaat of -paprika",
+      "until": "2026-12-29"
+    },
+    "zalm": {
+      "was": 775,
+      "now": 499,
+      "deal": "36% korting",
+      "name": "SPAR FoodClub gerookte zalm- of carpaccioschotel",
+      "until": "2026-12-29"
+    },
+    "komkommer": {
+      "was": 249,
+      "now": 150,
+      "deal": "multipack",
+      "name": "snackkomkommer, -tomaat of -paprika",
+      "until": "2026-12-29"
     }
   },
   "vomar": {
+    "gehakt": {
+      "was": 679,
+      "now": 499,
+      "deal": "27% korting",
+      "name": "Mager Rundergehakt",
+      "until": "2026-12-19"
+    },
     "kip": {
       "was": 949,
       "now": 749,
@@ -1194,7 +1215,7 @@
       "now": 399,
       "deal": "folder",
       "name": "Scharreleieren",
-      "until": "2026-12-16"
+      "until": "2026-12-19"
     },
     "fruit": {
       "was": 99,
