@@ -1,7 +1,7 @@
 {
   "week": "14–20 dec 2026",
   "source": "PrijsProfeet",
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "note": "Folder/actie, automatisch. Geen kassaprijs.",
   "ah": {
     "gehakt": {
@@ -54,11 +54,11 @@
       "until": "2026-12-20"
     },
     "rijst": {
-      "was": 249,
-      "now": 187,
-      "deal": "2e Halve Prijs",
-      "name": "Good boy Lekkere kauwsticks kip met rijst",
-      "until": "2026-12-20"
+      "was": 1099,
+      "now": 550,
+      "deal": "1 + 1 gratis",
+      "name": "Lucovitaal Rode gist rijst 3mg",
+      "until": "2026-12-27"
     },
     "wraps": {
       "was": 349,
@@ -82,11 +82,11 @@
       "until": "2026-12-20"
     },
     "mozzarella": {
-      "was": 259,
-      "now": 129,
-      "deal": "2e gratis",
-      "name": "Knorr Spaghetteria pomodoro mozzarella",
-      "until": "2026-12-20"
+      "was": 499,
+      "now": 333,
+      "deal": "2 + 1 gratis",
+      "name": "Zanetti Mozzarella di bufala campana",
+      "until": "2026-12-27"
     },
     "rookworst": {
       "was": 469,
@@ -198,6 +198,13 @@
   },
   "amazing_oriental": {},
   "boons_markt": {
+    "gehakt": {
+      "was": 705,
+      "now": 352,
+      "deal": "multipack",
+      "name": "Mager rundergehakt",
+      "until": "2026-12-27"
+    },
     "kip": {
       "was": 319,
       "now": 199,
@@ -206,10 +213,10 @@
       "until": "2026-12-20"
     },
     "boter": {
-      "was": 349,
-      "now": 261,
-      "deal": "25% korting",
-      "name": "Campina Botergoud roomboter of grasboter",
+      "was": 699,
+      "now": 599,
+      "deal": "limited",
+      "name": "Roomboter kerststaaf",
       "until": "2026-12-20"
     },
     "wraps": {
@@ -218,6 +225,13 @@
       "deal": "14% korting",
       "name": "Alle verse wraps",
       "until": "2026-12-20"
+    },
+    "spinazie": {
+      "was": 399,
+      "now": 299,
+      "deal": "25% korting",
+      "name": "Daily Chef quiche Lorraine of spinazie geitenkaas",
+      "until": "2026-12-27"
     },
     "paprika": {
       "was": 359,
@@ -233,12 +247,26 @@
       "name": "Achterham populair",
       "until": "2026-12-20"
     },
+    "mozzarella": {
+      "was": 399,
+      "now": 200,
+      "deal": "multipack",
+      "name": "Mini gourmet mozzarella sticks en/of kaasburgers",
+      "until": "2026-12-27"
+    },
     "rookworst": {
       "was": 399,
       "now": 275,
       "deal": "multipack",
       "name": "Ambachtelijke rookworst fijn en/of grof",
       "until": "2026-12-20"
+    },
+    "beleg": {
+      "was": 269,
+      "now": 188,
+      "deal": "30% korting",
+      "name": "Alle Leksands knäckebröd, Skippy pindakaas of St. Dalfour fruitspread",
+      "until": "2026-12-27"
     },
     "komkommer": {
       "was": 89,
@@ -371,6 +399,13 @@
       "deal": "2+2 GRATIS",
       "name": "Hak Wortelen extra fijn",
       "until": "2026-12-21"
+    },
+    "boter": {
+      "was": 299,
+      "now": 150,
+      "deal": "1+1 GRATIS",
+      "name": "Echte Boter Roomboter ongezouten",
+      "until": "2026-12-28"
     },
     "rijst": {
       "was": 255,
@@ -540,6 +575,13 @@
     }
   },
   "gewoon_coop": {
+    "gehakt": {
+      "was": 759,
+      "now": 759,
+      "deal": "1+1",
+      "name": "Mager rundergehakt",
+      "until": "2026-12-27"
+    },
     "kip": {
       "was": 319,
       "now": 199,
@@ -548,10 +590,10 @@
       "until": "2026-12-20"
     },
     "boter": {
-      "was": 349,
-      "now": 261,
-      "deal": "25% korting",
-      "name": "Campina Botergoud roomboter of grasboter",
+      "was": 699,
+      "now": 599,
+      "deal": "limited",
+      "name": "ROOMBOTER KERSTSTAAF",
       "until": "2026-12-20"
     },
     "wraps": {
@@ -560,6 +602,13 @@
       "deal": "14% korting",
       "name": "Alle verse wraps",
       "until": "2026-12-20"
+    },
+    "spinazie": {
+      "was": 409,
+      "now": 306,
+      "deal": "25% korting",
+      "name": "Daily Chef quiche Lorraine of spinazie geitenkaas",
+      "until": "2026-12-27"
     },
     "paprika": {
       "was": 359,
@@ -575,12 +624,26 @@
       "name": "Achterham populair",
       "until": "2026-12-20"
     },
+    "mozzarella": {
+      "was": 429,
+      "now": 215,
+      "deal": "multipack",
+      "name": "Mini gourmet mozzarella sticks en/of kaasburgers",
+      "until": "2026-12-27"
+    },
     "rookworst": {
       "was": 399,
       "now": 275,
       "deal": "multipack",
       "name": "Ambachtelijke rookworst fijn en/of grof",
       "until": "2026-12-20"
+    },
+    "beleg": {
+      "was": 279,
+      "now": 195,
+      "deal": "30% korting",
+      "name": "Alle Leksands knäckebröd, Skippy pindakaas of St. Dalfour fruitspread",
+      "until": "2026-12-27"
     },
     "komkommer": {
       "was": 89,
@@ -634,10 +697,10 @@
       "until": "2026-12-27"
     },
     "paprika": {
-      "was": 329,
-      "now": 200,
-      "deal": "multipack",
-      "name": "Duyvis Tijgernootjes bbq paprika",
+      "was": 299,
+      "now": 199,
+      "deal": "33% korting",
+      "name": "Rode puntpaprika",
       "until": "2026-12-27"
     },
     "ham": {
@@ -755,15 +818,15 @@
       "until": "2026-12-20"
     },
     "hagelslag": {
-      "was": 649,
-      "now": 433,
+      "was": 669,
+      "now": 446,
       "deal": "2+1 gratis",
       "name": "De Ruijter Hagelslag Royaal 390 g",
       "until": "2026-12-20"
     },
     "fruit": {
-      "was": 269,
-      "now": 179,
+      "was": 279,
+      "now": 186,
       "deal": "2+1 gratis",
       "name": "Venz Rimboe Bananen Split 200g",
       "until": "2026-12-20"
@@ -842,6 +905,13 @@
     }
   },
   "mcd": {
+    "gehakt": {
+      "was": 705,
+      "now": 352,
+      "deal": "multipack",
+      "name": "Mager rundergehakt",
+      "until": "2026-12-27"
+    },
     "kip": {
       "was": 319,
       "now": 199,
@@ -855,6 +925,13 @@
       "deal": "limited",
       "name": "Roomboter kerststaaf",
       "until": "2026-12-20"
+    },
+    "spinazie": {
+      "was": 409,
+      "now": 306,
+      "deal": "25% korting",
+      "name": "Daily Chef quiche Lorraine of spinazie geitenkaas",
+      "until": "2026-12-27"
     },
     "paprika": {
       "was": 369,
@@ -870,12 +947,26 @@
       "name": "Achterham populair",
       "until": "2026-12-20"
     },
+    "mozzarella": {
+      "was": 399,
+      "now": 200,
+      "deal": "multipack",
+      "name": "Mini gourmet mozzarella sticks en/of kaasburgers",
+      "until": "2026-12-27"
+    },
     "rookworst": {
       "was": 409,
       "now": 275,
       "deal": "multipack",
       "name": "Ambachtelijke rookworst fijn en/of grof",
       "until": "2026-12-20"
+    },
+    "beleg": {
+      "was": 275,
+      "now": 192,
+      "deal": "30% korting",
+      "name": "Alle Leksands knäckebröd, Skippy pindakaas of St. Dalfour fruitspread",
+      "until": "2026-12-27"
     },
     "komkommer": {
       "was": 99,
@@ -939,18 +1030,18 @@
       "until": "2026-12-22"
     },
     "kip": {
-      "was": 349,
-      "now": 262,
-      "deal": "25% korting",
-      "name": "Biologisch PLUS Gerookte Kipfilet",
-      "until": "2026-12-22"
+      "was": 984,
+      "now": 836,
+      "deal": "15% korting",
+      "name": "Biologisch PLUS Kipfilet 2 stuks",
+      "until": "2026-12-21"
     },
     "ui": {
-      "was": 115,
-      "now": 89,
+      "was": 199,
+      "now": 99,
       "deal": "multipack",
-      "name": "Biologisch PLUS Uien geel",
-      "until": "2026-12-22"
+      "name": "Plus Rode uien gesneden",
+      "until": "2026-12-21"
     },
     "boter": {
       "was": 229,
@@ -964,14 +1055,14 @@
       "now": 200,
       "deal": "multipack",
       "name": "Plus Groene pesto",
-      "until": "2026-12-19"
+      "until": "2026-12-20"
     },
     "rijst": {
       "was": 1199,
       "now": 600,
       "deal": "1+1",
       "name": "Lucovitaal Rode gist rijst",
-      "until": "2026-12-19"
+      "until": "2026-12-20"
     },
     "spinazie": {
       "was": 499,
@@ -981,11 +1072,11 @@
       "until": "2026-12-22"
     },
     "paprika": {
-      "was": 269,
-      "now": 200,
+      "was": 229,
+      "now": 167,
       "deal": "multipack",
-      "name": "Aviko Wavy Blends Paprika",
-      "until": "2026-12-22"
+      "name": "Plus Paprika krokantje",
+      "until": "2026-12-20"
     },
     "ham": {
       "was": 369,
@@ -993,6 +1084,13 @@
       "deal": "25% korting",
       "name": "Biologisch PLUS Slagers achterham",
       "until": "2026-12-22"
+    },
+    "mozzarella": {
+      "was": 299,
+      "now": 150,
+      "deal": "1+1",
+      "name": "Feestelijk PLUS Gourmet mini mozzarella",
+      "until": "2026-12-21"
     },
     "rookworst": {
       "was": 469,
@@ -1028,6 +1126,13 @@
       "deal": "30% korting",
       "name": "Philadelphia Zuivelspread Feta komkommer",
       "until": "2026-12-22"
+    },
+    "champignon": {
+      "was": 159,
+      "now": 99,
+      "deal": "multipack",
+      "name": "Plus Kastanjechampignons gesneden",
+      "until": "2026-12-21"
     },
     "lasagne": {
       "was": 299,
@@ -1144,7 +1249,7 @@
       "until": "2026-12-19"
     },
     "komkommer": {
-      "was": 420,
+      "was": 430,
       "now": 300,
       "deal": "aanbieding",
       "name": "Groene Salade Komkommer & Tomaat",
@@ -1216,13 +1321,6 @@
       "deal": "folder",
       "name": "Scharreleieren",
       "until": "2026-12-19"
-    },
-    "fruit": {
-      "was": 99,
-      "now": 99,
-      "deal": "folder",
-      "name": "Bananen",
-      "until": "2026-12-17"
     },
     "zalm": {
       "was": 599,
