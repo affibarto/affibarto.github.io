@@ -1,7 +1,7 @@
 {
   "week": "14–20 dec 2026",
   "source": "PrijsProfeet",
-  "fetched": "2026-12-18",
+  "fetched": "2026-12-19",
   "note": "Folder/actie, automatisch. Geen kassaprijs.",
   "ah": {
     "gehakt": {
@@ -29,7 +29,7 @@
       "was": 299,
       "now": 250,
       "deal": "2 voor 5.00",
-      "name": "AH Cheddar geraspte kaas",
+      "name": "AH Emmentaler geraspte kaas",
       "until": "2026-12-20"
     },
     "boter": {
@@ -142,7 +142,7 @@
     "boter": {
       "was": 249,
       "now": 249,
-      "deal": "OP=OP",
+      "deal": "folder",
       "name": "Rijkgevulde roomboter amandelstaaf",
       "until": "2026-12-20"
     },
@@ -175,11 +175,11 @@
       "until": "2026-12-20"
     },
     "beleg": {
-      "was": 299,
-      "now": 299,
+      "was": 249,
+      "now": 249,
       "deal": "OP=OP",
-      "name": "Vogelpindakaas 2-pack",
-      "until": "2026-12-18"
+      "name": "Pindakaas",
+      "until": "2026-12-27"
     },
     "zalm": {
       "was": 379,
@@ -283,13 +283,6 @@
       "deal": "29% korting",
       "name": "Bami/nasi of macaroni/spaghetti groentepakket",
       "until": "2026-12-20"
-    },
-    "kip": {
-      "was": 1049,
-      "now": 750,
-      "deal": "28% korting",
-      "name": "Kipfilet",
-      "until": "2026-12-18"
     },
     "kaas": {
       "was": 315,
@@ -474,11 +467,11 @@
       "until": "2026-12-19"
     },
     "ui": {
-      "was": 99,
-      "now": 89,
-      "deal": "10% korting",
-      "name": "Bio+ Bio gele uien",
-      "until": "2026-12-19"
+      "was": 119,
+      "now": 99,
+      "deal": "17% korting",
+      "name": "1 de Beste Rode uien",
+      "until": "2026-12-26"
     },
     "boter": {
       "was": 299,
@@ -487,6 +480,13 @@
       "name": "Lurpak Roomboter blok gezouten",
       "until": "2026-12-19"
     },
+    "pesto": {
+      "was": 199,
+      "now": 169,
+      "deal": "15% korting",
+      "name": "Bits & Bites Pesto groen",
+      "until": "2026-12-26"
+    },
     "rijst": {
       "was": 249,
       "now": 89,
@@ -494,12 +494,26 @@
       "name": "Lassie Rijst poke bowl",
       "until": "2026-12-19"
     },
+    "hagelslag": {
+      "was": 375,
+      "now": 249,
+      "deal": "34% korting",
+      "name": "Venz Hagelslag melk",
+      "until": "2026-12-26"
+    },
     "komkommer": {
       "was": 285,
       "now": 149,
       "deal": "48% korting",
       "name": "Philadelphia Roomkaas feta & komkommer",
       "until": "2026-12-19"
+    },
+    "champignon": {
+      "was": 149,
+      "now": 129,
+      "deal": "13% korting",
+      "name": "1 de Beste Gesneden champignons",
+      "until": "2026-12-26"
     }
   },
   "ekoplaza": {
@@ -760,6 +774,13 @@
       "deal": "5 voor 10,00",
       "name": "Jumbo Gourmet Mini Kipfilet 120 g",
       "until": "2027-01-12"
+    },
+    "wortel": {
+      "was": 249,
+      "now": 225,
+      "deal": "2 voor 4,49",
+      "name": "Eat Me Mini Wortelen met Loof 150 g",
+      "until": "2026-12-27"
     },
     "boter": {
       "was": 409,
@@ -1055,14 +1076,14 @@
       "now": 200,
       "deal": "multipack",
       "name": "Plus Groene pesto",
-      "until": "2026-12-20"
+      "until": "2026-12-21"
     },
     "rijst": {
       "was": 1199,
       "now": 600,
       "deal": "1+1",
       "name": "Lucovitaal Rode gist rijst",
-      "until": "2026-12-20"
+      "until": "2026-12-21"
     },
     "spinazie": {
       "was": 499,
@@ -1076,7 +1097,7 @@
       "now": 167,
       "deal": "multipack",
       "name": "Plus Paprika krokantje",
-      "until": "2026-12-20"
+      "until": "2026-12-21"
     },
     "ham": {
       "was": 369,
@@ -1186,8 +1207,8 @@
       "until": "2026-12-19"
     },
     "boter": {
-      "was": 418,
-      "now": 209,
+      "was": 399,
+      "now": 200,
       "deal": "1+1 gratis",
       "name": "Den Eelder gekarnde roomboter ongezouten",
       "until": "2026-12-19"
