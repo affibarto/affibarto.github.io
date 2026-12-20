@@ -1,7 +1,7 @@
 {
   "week": "14–20 dec 2026",
   "source": "PrijsProfeet",
-  "fetched": "2026-12-19",
+  "fetched": "2026-12-20",
   "stores": [
     {
       "id": "dirk",
@@ -134,13 +134,6 @@
       "n": "Nettorama",
       "pp": "nettorama",
       "file": "folder-nettorama.json",
-      "count": 100
-    },
-    {
-      "id": "poiesz",
-      "n": "Poiesz",
-      "pp": "poiesz",
-      "file": "folder-poiesz.json",
       "count": 100
     },
     {
