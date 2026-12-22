@@ -1,7 +1,7 @@
 {
   "week": "21–27 dec 2026",
   "source": "PrijsProfeet",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-22",
   "note": "Folder/actie, automatisch. Geen kassaprijs.",
   "ah": {
     "pasta": {
@@ -16,6 +16,13 @@
       "now": 250,
       "deal": "2 voor 5.00",
       "name": "AH Cheddar geraspte kaas",
+      "until": "2026-12-27"
+    },
+    "boter": {
+      "was": 215,
+      "now": 175,
+      "deal": "2 voor 3.50",
+      "name": "AH Roomboter krakelingen gesuikerd",
       "until": "2026-12-27"
     },
     "rijst": {
@@ -47,7 +54,7 @@
       "until": "2026-12-27"
     },
     "fruit": {
-      "was": 199,
+      "was": 219,
       "now": 175,
       "deal": "2 voor 3.50",
       "name": "Chiquita Ready to eat bananen",
@@ -219,7 +226,7 @@
       "now": 325,
       "deal": "35% korting",
       "name": "Scharreleieren",
-      "until": "2026-12-21"
+      "until": "2026-12-28"
     },
     "ham": {
       "was": 265,
@@ -288,40 +295,12 @@
     }
   },
   "dekamarkt": {
-    "gehakt": {
-      "was": 533,
-      "now": 499,
-      "deal": "500 gram 4,99",
-      "name": "DekaVers Rundergehakt",
-      "until": "2026-12-21"
-    },
-    "pasta": {
-      "was": 569,
-      "now": 449,
-      "deal": "per stuk 4,49",
-      "name": "Deka's keuken Spaghetti bolognese pesto",
-      "until": "2026-12-21"
-    },
     "tomaat": {
       "was": 165,
       "now": 99,
       "deal": "per stuk 0,99",
       "name": "Heinz Tomatenblokjes knoflook",
       "until": "2026-12-28"
-    },
-    "aardappel": {
-      "was": 219,
-      "now": 149,
-      "deal": "1 kilo 1,49",
-      "name": "Bio+ Biologische aardappelen kruimig",
-      "until": "2026-12-21"
-    },
-    "wortel": {
-      "was": 195,
-      "now": 97,
-      "deal": "2+2 GRATIS",
-      "name": "Hak Wortelen extra fijn",
-      "until": "2026-12-21"
     },
     "boter": {
       "was": 299,
@@ -330,26 +309,12 @@
       "name": "Echte Boter Roomboter ongezouten",
       "until": "2026-12-28"
     },
-    "rijst": {
-      "was": 255,
-      "now": 99,
-      "deal": "2 voor 1,99",
-      "name": "Lassie Rijst poke bowl",
-      "until": "2026-12-21"
-    },
-    "spinazie": {
-      "was": 345,
-      "now": 173,
-      "deal": "2+2 GRATIS",
-      "name": "Hak Spinazie",
-      "until": "2026-12-21"
-    },
     "paprika": {
-      "was": 319,
-      "now": 159,
-      "deal": "2+2 GRATIS",
-      "name": "Hak Uit de oven gevulde paprika",
-      "until": "2026-12-21"
+      "was": 197,
+      "now": 98,
+      "deal": "1+1 GRATIS",
+      "name": "Chio Heartbreakers paprika",
+      "until": "2026-12-28"
     },
     "ham": {
       "was": 299,
@@ -365,26 +330,12 @@
       "name": "Wagner Piccolinis mozzarella tomaat 9 stuks",
       "until": "2026-12-28"
     },
-    "rookworst": {
-      "was": 569,
-      "now": 449,
-      "deal": "per stuk 4,49",
-      "name": "Deka's keuken Boerenkoolstamppot met rookworst",
-      "until": "2026-12-21"
-    },
-    "hagelslag": {
-      "was": 395,
-      "now": 296,
-      "deal": "2e halve PRIJS",
-      "name": "Venz Hagelslag puur",
-      "until": "2026-12-21"
-    },
     "zalm": {
-      "was": 429,
-      "now": 215,
-      "deal": "1+1 GRATIS",
-      "name": "Gerookte zalm",
-      "until": "2026-12-21"
+      "was": 329,
+      "now": 125,
+      "deal": "2 voor 2,49",
+      "name": "DekaVers Salade gerookte zalm",
+      "until": "2026-12-28"
     },
     "komkommer": {
       "was": 229,
@@ -464,70 +415,70 @@
     "kaas": {
       "was": 549,
       "now": 439,
-      "deal": "20% korting",
+      "deal": "VAN-VOOR ACTIE",
       "name": "Plantaardig alternatief voor geraspte kaas Juliette",
       "until": "2026-12-27"
     },
     "boter": {
       "was": 449,
       "now": 379,
-      "deal": "16% korting",
+      "deal": "VAN-VOOR ACTIE",
       "name": "Ongezouten roomboter",
       "until": "2026-12-27"
     },
     "pesto": {
       "was": 319,
       "now": 319,
-      "deal": "multipack",
+      "deal": "2 VOOR 6.00",
       "name": "Hummus groene pesto",
       "until": ""
     },
     "spinazie": {
       "was": 1099,
       "now": 879,
-      "deal": "20% korting",
+      "deal": "VAN-VOOR ACTIE",
       "name": "Quiche truffel paddenstoel spinazie",
       "until": "2026-12-27"
     },
     "paprika": {
       "was": 379,
       "now": 322,
-      "deal": "15% korting",
+      "deal": "VAN-VOOR ACTIE",
       "name": "Vegan paté paprika",
       "until": "2026-12-27"
     },
     "ham": {
       "was": 439,
       "now": 395,
-      "deal": "10% korting",
+      "deal": "VAN-VOOR ACTIE",
       "name": "Achterham gerookt",
       "until": "2026-12-27"
     },
     "mozzarella": {
       "was": 409,
       "now": 347,
-      "deal": "15% korting",
+      "deal": "VAN-VOOR ACTIE",
       "name": "Geraspte mozzarella",
       "until": "2026-12-27"
     },
     "beleg": {
       "was": 479,
       "now": 479,
-      "deal": "1+1",
+      "deal": "2DE HALVE PRIJS",
       "name": "Pindakaas",
       "until": "2026-12-27"
     },
     "zalm": {
       "was": 1094,
       "now": 984,
-      "deal": "10% korting",
+      "deal": "VAN-VOOR ACTIE",
       "name": "Gerookte zalm filet",
       "until": "2026-12-27"
     },
     "champignon": {
       "was": 889,
       "now": 709,
-      "deal": "20% korting",
+      "deal": "VAN-VOOR ACTIE",
       "name": "Quiche spinazie kastanjechampignons",
       "until": "2026-12-27"
     }
@@ -535,8 +486,8 @@
   "gewoon_coop": {
     "gehakt": {
       "was": 759,
-      "now": 759,
-      "deal": "1+1",
+      "now": 379,
+      "deal": "multipack",
       "name": "Mager rundergehakt",
       "until": "2026-12-27"
     },
@@ -884,9 +835,9 @@
     },
     "paprika": {
       "was": 349,
-      "now": 175,
-      "deal": "1+1",
-      "name": "Feestelijk PLUS Gourmet mini kipfiletlapje paprika",
+      "now": 249,
+      "deal": "multipack",
+      "name": "Plus Puntpaprika rood",
       "until": "2026-12-27"
     },
     "ham": {
@@ -969,10 +920,10 @@
       "until": "2026-12-26"
     },
     "paprika": {
-      "was": 229,
-      "now": 229,
-      "deal": "3 stuks 5.00",
-      "name": "Snackpaprika pitloos",
+      "was": 280,
+      "now": 150,
+      "deal": "2 zakken 3.00",
+      "name": "Chio Borrel Bites Mix Paprika Sweet Chili",
       "until": "2026-12-26"
     },
     "ham": {
@@ -980,6 +931,13 @@
       "now": 250,
       "deal": "aanbieding",
       "name": "Boerenachterham",
+      "until": "2026-12-26"
+    },
+    "mozzarella": {
+      "was": 450,
+      "now": 450,
+      "deal": "1 stuk 4.50",
+      "name": "Ovenschaal pangasius mozzarella",
       "until": "2026-12-26"
     },
     "hagelslag": {
@@ -998,7 +956,7 @@
     },
     "komkommer": {
       "was": 229,
-      "now": 229,
+      "now": 167,
       "deal": "3 stuks 5.00",
       "name": "Snack komkommers",
       "until": "2026-12-26"
