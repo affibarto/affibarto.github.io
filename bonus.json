@@ -1,7 +1,7 @@
 {
   "week": "21–27 dec 2026",
   "source": "PrijsProfeet",
-  "fetched": "2026-12-22",
+  "fetched": "2026-12-23",
   "note": "Folder/actie, automatisch. Geen kassaprijs.",
   "ah": {
     "pasta": {
@@ -16,13 +16,6 @@
       "now": 250,
       "deal": "2 voor 5.00",
       "name": "AH Cheddar geraspte kaas",
-      "until": "2026-12-27"
-    },
-    "boter": {
-      "was": 215,
-      "now": 175,
-      "deal": "2 voor 3.50",
-      "name": "AH Roomboter krakelingen gesuikerd",
       "until": "2026-12-27"
     },
     "rijst": {
@@ -213,6 +206,13 @@
       "deal": "1+1",
       "name": "Vergeer geraspte kaas alle soorten",
       "until": "2026-12-27"
+    },
+    "boter": {
+      "was": 99,
+      "now": 50,
+      "deal": "multipack",
+      "name": "Roomboter appelflap",
+      "until": "2026-12-23"
     },
     "paprika": {
       "was": 299,
@@ -536,9 +536,9 @@
       "until": "2026-12-27"
     },
     "melk": {
-      "was": 173,
+      "was": 183,
       "now": 159,
-      "deal": "8% korting",
+      "deal": "13% korting",
       "name": "Arla Biologisch halfvolle melk",
       "until": "2026-12-27"
     },
@@ -812,27 +812,6 @@
       "name": "Campina Verse roomboter gezouten",
       "until": "2026-12-27"
     },
-    "pesto": {
-      "was": 329,
-      "now": 200,
-      "deal": "multipack",
-      "name": "Plus Groene pesto",
-      "until": "2026-12-22"
-    },
-    "rijst": {
-      "was": 1199,
-      "now": 600,
-      "deal": "1+1",
-      "name": "Lucovitaal Rode gist rijst",
-      "until": "2026-12-22"
-    },
-    "wraps": {
-      "was": 349,
-      "now": 200,
-      "deal": "multipack",
-      "name": "Plus Zalmwraps",
-      "until": "2026-12-22"
-    },
     "paprika": {
       "was": 349,
       "now": 249,
@@ -860,13 +839,6 @@
       "deal": "multipack",
       "name": "Plus Lichte salade Gerookte Zalm",
       "until": "2026-12-27"
-    },
-    "komkommer": {
-      "was": 229,
-      "now": 167,
-      "deal": "multipack",
-      "name": "Plus Snoepkomkommer",
-      "until": "2026-12-22"
     },
     "champignon": {
       "was": 159,
