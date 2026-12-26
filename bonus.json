@@ -1,7 +1,7 @@
 {
   "week": "21–27 dec 2026",
   "source": "PrijsProfeet",
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-26",
   "note": "Folder/actie, automatisch. Geen kassaprijs.",
   "ah": {
     "pasta": {
@@ -30,6 +30,13 @@
       "now": 250,
       "deal": "2 voor 5.00",
       "name": "AH Cheddar geraspte kaas",
+      "until": "2026-12-27"
+    },
+    "boter": {
+      "was": 215,
+      "now": 175,
+      "deal": "2 voor 3.50",
+      "name": "AH Roomboter krakelingen gesuikerd",
       "until": "2026-12-27"
     },
     "pesto": {
@@ -263,13 +270,6 @@
     }
   },
   "coop": {
-    "kip": {
-      "was": 1049,
-      "now": 750,
-      "deal": "28% korting",
-      "name": "Kipfilet",
-      "until": "2026-12-25"
-    },
     "aardappel": {
       "was": 159,
       "now": 125,
@@ -417,6 +417,13 @@
   },
   "delhaize": {},
   "dirk": {
+    "kip": {
+      "was": 475,
+      "now": 199,
+      "deal": "58% korting",
+      "name": "Knorr Trattoria kipfilet toscana",
+      "until": "2027-01-01"
+    },
     "ui": {
       "was": 119,
       "now": 99,
@@ -438,12 +445,26 @@
       "name": "Bits & Bites Pesto groen",
       "until": "2026-12-26"
     },
+    "spinazie": {
+      "was": 329,
+      "now": 149,
+      "deal": "55% korting",
+      "name": "Hak Spinazie",
+      "until": "2027-01-01"
+    },
     "paprika": {
       "was": 289,
       "now": 249,
       "deal": "14% korting",
       "name": "Puntpaprika rood",
       "until": "2026-12-26"
+    },
+    "mozzarella": {
+      "was": 349,
+      "now": 169,
+      "deal": "52% korting",
+      "name": "Wagner Piccolinis mozzarella tomaat 9 stuks",
+      "until": "2027-01-01"
     },
     "hagelslag": {
       "was": 375,
@@ -803,13 +824,6 @@
       "name": "Jumbo Achterham 140 g",
       "until": "2027-01-05"
     },
-    "mozzarella": {
-      "was": 399,
-      "now": 299,
-      "deal": "2e halve prijs",
-      "name": "Dr. Oetker Ristorante Piadina Salame Mozzarella Flatbread 2 stuks",
-      "until": "2027-01-03"
-    },
     "rookworst": {
       "was": 599,
       "now": 419,
@@ -1020,14 +1034,14 @@
       "now": 200,
       "deal": "multipack",
       "name": "Plus Groene pesto",
-      "until": "2026-12-27"
+      "until": "2026-12-28"
     },
     "rijst": {
       "was": 1199,
       "now": 600,
       "deal": "1+1",
       "name": "Lucovitaal Rode gist rijst",
-      "until": "2026-12-27"
+      "until": "2026-12-28"
     },
     "spinazie": {
       "was": 499,
