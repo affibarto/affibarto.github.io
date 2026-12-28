@@ -1,7 +1,7 @@
 {
-  "week": "21–27 dec 2026",
+  "week": "28–3 jan 2027",
   "source": "PrijsProfeet",
-  "fetched": "2026-12-27",
+  "fetched": "2026-12-28",
   "stores": [
     {
       "id": "dirk",
@@ -99,7 +99,7 @@
       "n": "Boons Markt",
       "pp": "boons_markt",
       "file": "folder-boons_markt.json",
-      "count": 100
+      "count": 87
     },
     {
       "id": "coop",
@@ -113,28 +113,28 @@
       "n": "Dagwinkel",
       "pp": "dagwinkel",
       "file": "folder-dagwinkel.json",
-      "count": 68
+      "count": 62
     },
     {
       "id": "gewoon_coop",
       "n": "Gewoon Coop",
       "pp": "gewoon_coop",
       "file": "folder-gewoon_coop.json",
-      "count": 100
+      "count": 88
     },
     {
       "id": "mcd",
       "n": "Mcd",
       "pp": "mcd",
       "file": "folder-mcd.json",
-      "count": 100
+      "count": 86
     },
     {
       "id": "nettorama",
       "n": "Nettorama",
       "pp": "nettorama",
       "file": "folder-nettorama.json",
-      "count": 100
+      "count": 94
     },
     {
       "id": "poiesz",
