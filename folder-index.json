@@ -1,7 +1,7 @@
 {
   "week": "28–3 jan 2027",
   "source": "PrijsProfeet",
-  "fetched": "2026-12-29",
+  "fetched": "2026-12-30",
   "stores": [
     {
       "id": "dirk",
@@ -120,7 +120,7 @@
       "n": "Gewoon Coop",
       "pp": "gewoon_coop",
       "file": "folder-gewoon_coop.json",
-      "count": 94
+      "count": 88
     },
     {
       "id": "mcd",
@@ -142,13 +142,6 @@
       "pp": "poiesz",
       "file": "folder-poiesz.json",
       "count": 100
-    },
-    {
-      "id": "spar",
-      "n": "Spar",
-      "pp": "spar",
-      "file": "folder-spar.json",
-      "count": 50
     }
   ]
 }

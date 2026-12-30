@@ -1,7 +1,7 @@
 {
   "week": "28–3 jan 2027",
   "source": "PrijsProfeet",
-  "fetched": "2026-12-29",
+  "fetched": "2026-12-30",
   "note": "Folder/actie, automatisch. Geen kassaprijs.",
   "ah": {
     "pasta": {
@@ -139,6 +139,20 @@
       "name": "Kipfilet met tuinkruiden",
       "until": "2027-01-03"
     },
+    "wortel": {
+      "was": 99,
+      "now": 79,
+      "deal": "20% korting",
+      "name": "Geschrapte wortelen",
+      "until": "2027-01-10"
+    },
+    "wraps": {
+      "was": 169,
+      "now": 139,
+      "deal": "-17%",
+      "name": "High protein wraps",
+      "until": "2027-01-10"
+    },
     "sla": {
       "was": 119,
       "now": 89,
@@ -166,6 +180,13 @@
       "deal": "OP=OP",
       "name": "Rookworst pittig of kip",
       "until": "2027-01-03"
+    },
+    "beleg": {
+      "was": 465,
+      "now": 349,
+      "deal": "TOT -24%",
+      "name": "Pindakaas",
+      "until": "2027-01-10"
     },
     "komkommer": {
       "was": 89,
@@ -889,12 +910,19 @@
   },
   "picnic": {},
   "plus": {
+    "gehakt": {
+      "was": 899,
+      "now": 764,
+      "deal": "15% korting",
+      "name": "Biologisch PLUS Rundergehakt",
+      "until": "2027-01-07"
+    },
     "kip": {
-      "was": 179,
-      "now": 119,
-      "deal": "1+1",
-      "name": "Sheba Filets Kipfilet stukjes in saus",
-      "until": "2027-01-02"
+      "was": 309,
+      "now": 199,
+      "deal": "36% korting",
+      "name": "PLUS Puur van smaak Flinterdun Kipfilet",
+      "until": "2027-01-07"
     },
     "aardappel": {
       "was": 229,
@@ -903,12 +931,19 @@
       "name": "Biologisch PLUS Kruimige aardappelen",
       "until": "2027-01-02"
     },
+    "ui": {
+      "was": 299,
+      "now": 224,
+      "deal": "25% korting",
+      "name": "Kesbeke Zilveruien",
+      "until": "2027-01-07"
+    },
     "boter": {
       "was": 349,
       "now": 300,
       "deal": "multipack",
-      "name": "Feestelijk PLUS Roomboter kerstkransjes",
-      "until": "2026-12-29"
+      "name": "PLUS Korenlanders Roomboter margrietjes",
+      "until": "2027-01-01"
     },
     "yoghurt": {
       "was": 189,
@@ -922,14 +957,14 @@
       "now": 200,
       "deal": "multipack",
       "name": "Plus Groene pesto",
-      "until": "2026-12-29"
+      "until": "2027-01-01"
     },
     "rijst": {
       "was": 1199,
       "now": 600,
       "deal": "1+1",
       "name": "Lucovitaal Rode gist rijst",
-      "until": "2026-12-29"
+      "until": "2027-01-01"
     },
     "spinazie": {
       "was": 195,
@@ -939,18 +974,18 @@
       "until": "2027-01-02"
     },
     "paprika": {
-      "was": 249,
-      "now": 150,
-      "deal": "multipack",
-      "name": "Doritos Pure Paprika",
-      "until": "2027-01-02"
+      "was": 349,
+      "now": 175,
+      "deal": "1+1",
+      "name": "Feestelijk PLUS Gourmet mini kipfiletlapje paprika",
+      "until": "2026-12-31"
     },
     "ham": {
       "was": 209,
       "now": 200,
       "deal": "multipack",
       "name": "PLUS Puur van smaak Kleintje Achterham",
-      "until": "2026-12-29"
+      "until": "2027-01-01"
     },
     "rookworst": {
       "was": 349,
@@ -959,12 +994,19 @@
       "name": "Het Borrelhuys Rookworst bommetjes",
       "until": "2027-01-02"
     },
+    "beleg": {
+      "was": 439,
+      "now": 220,
+      "deal": "50% korting",
+      "name": "BioToday Pindakaas chili bio",
+      "until": "2027-01-07"
+    },
     "zalm": {
       "was": 415,
       "now": 200,
       "deal": "multipack",
       "name": "Johma Zalm salade",
-      "until": "2027-01-02"
+      "until": "2026-12-31"
     },
     "komkommer": {
       "was": 419,
@@ -1068,33 +1110,19 @@
     }
   },
   "spar": {
-    "boter": {
-      "was": 399,
-      "now": 349,
-      "deal": "13% korting",
-      "name": "Bakkershart luxe roomboter amandelstol",
-      "until": "2026-12-29"
-    },
-    "paprika": {
-      "was": 249,
-      "now": 150,
-      "deal": "multipack",
-      "name": "snackkomkommer, -tomaat of -paprika",
-      "until": "2026-12-29"
-    },
-    "zalm": {
-      "was": 775,
-      "now": 499,
+    "aardappel": {
+      "was": 155,
+      "now": 99,
       "deal": "36% korting",
-      "name": "SPAR FoodClub gerookte zalm- of carpaccioschotel",
-      "until": "2026-12-29"
+      "name": "kruimige of vastkokende aardappelen",
+      "until": "2027-01-06"
     },
-    "komkommer": {
-      "was": 249,
-      "now": 150,
-      "deal": "multipack",
-      "name": "snackkomkommer, -tomaat of -paprika",
-      "until": "2026-12-29"
+    "boter": {
+      "was": 275,
+      "now": 275,
+      "deal": "korting",
+      "name": "SPAR appeltaart met roomboter",
+      "until": "2027-01-06"
     }
   },
   "vomar": {
