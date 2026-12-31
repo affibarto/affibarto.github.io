@@ -1,7 +1,7 @@
 {
   "week": "28–3 jan 2027",
   "source": "PrijsProfeet",
-  "fetched": "2026-12-30",
+  "fetched": "2026-12-31",
   "note": "Folder/actie, automatisch. Geen kassaprijs.",
   "ah": {
     "pasta": {
@@ -96,10 +96,10 @@
       "until": "2027-01-03"
     },
     "zalm": {
-      "was": 549,
-      "now": 275,
-      "deal": "1 + 1 gratis",
-      "name": "IAMS Naturally cat adult zalm & rijst",
+      "was": 899,
+      "now": 449,
+      "deal": "50% Op=Op korting",
+      "name": "AH Excellent Zalm en croûte",
       "until": "2027-01-03"
     },
     "komkommer": {
@@ -142,7 +142,7 @@
     "wortel": {
       "was": 99,
       "now": 79,
-      "deal": "20% korting",
+      "deal": "-20%",
       "name": "Geschrapte wortelen",
       "until": "2027-01-10"
     },
@@ -262,13 +262,6 @@
       "deal": "1+1",
       "name": "Graaffs Goud geraspte kaas",
       "until": "2027-01-03"
-    },
-    "boter": {
-      "was": 99,
-      "now": 50,
-      "deal": "multipack",
-      "name": "Roomboter appelflap",
-      "until": "2026-12-30"
     },
     "pesto": {
       "was": 219,
@@ -415,7 +408,7 @@
       "until": "2027-01-04"
     },
     "paprika": {
-      "was": 319,
+      "was": 329,
       "now": 199,
       "deal": "500 gram 1,99",
       "name": "Puntpaprika rood",
@@ -677,6 +670,13 @@
     }
   },
   "jumbo": {
+    "gehakt": {
+      "was": 449,
+      "now": 225,
+      "deal": "1+1 gratis",
+      "name": "Jumbo Rundergehakt 300 g",
+      "until": "2027-01-12"
+    },
     "tomaat": {
       "was": 179,
       "now": 99,
@@ -685,18 +685,18 @@
       "until": "2027-01-03"
     },
     "kip": {
-      "was": 300,
+      "was": 499,
       "now": 200,
-      "deal": "5 voor 10,00",
-      "name": "Jumbo Gourmet Mini Kipfilet 120 g",
-      "until": "2027-01-13"
+      "deal": "2+3 gratis",
+      "name": "Knorr Trattoria Pastagerecht Kipfilet Toscana 231 g",
+      "until": "2027-01-12"
     },
     "aardappel": {
-      "was": 119,
-      "now": 99,
-      "deal": "2 voor 1,99",
-      "name": "Jumbo Aardappelen Kruimig 1 kg",
-      "until": "2027-01-03"
+      "was": 469,
+      "now": 235,
+      "deal": "1+1 gratis",
+      "name": "Jumbo Biologisch Aardappelen Kruimig 2,5 kg",
+      "until": "2027-01-12"
     },
     "wortel": {
       "was": 139,
@@ -732,6 +732,13 @@
       "deal": "2 voor 4,50",
       "name": "Jumbo Groene Pesto Salade 200 g",
       "until": "2027-01-05"
+    },
+    "spinazie": {
+      "was": 499,
+      "now": 350,
+      "deal": "2 voor 6,99",
+      "name": "Jumbo Stamppot Spinazie met Hamburger in Jus 500 g",
+      "until": "2027-01-12"
     },
     "paprika": {
       "was": 299,
@@ -798,6 +805,27 @@
       "name": "Extra mager rundergehakt",
       "until": "2027-01-03"
     },
+    "kip": {
+      "was": 269,
+      "now": 269,
+      "deal": "folder",
+      "name": "Scharrelkipfilet gerookt",
+      "until": "2027-01-10"
+    },
+    "aardappel": {
+      "was": 119,
+      "now": 119,
+      "deal": "korting",
+      "name": "Aardappelen Kruimig of vastkokend",
+      "until": "2027-01-10"
+    },
+    "spinazie": {
+      "was": 159,
+      "now": 159,
+      "deal": "korting",
+      "name": "CHEF SELECT Spinazie gewassen",
+      "until": "2027-01-10"
+    },
     "sla": {
       "was": 99,
       "now": 99,
@@ -812,6 +840,13 @@
       "name": "Achterham of gebraden gehakt",
       "until": "2027-01-03"
     },
+    "mozzarella": {
+      "was": 499,
+      "now": 499,
+      "deal": "folder",
+      "name": "Geraspte mozzarella",
+      "until": "2027-01-10"
+    },
     "beleg": {
       "was": 499,
       "now": 499,
@@ -819,12 +854,26 @@
       "name": "Pindakaas voor vogels",
       "until": "2027-01-03"
     },
+    "fruit": {
+      "was": 115,
+      "now": 115,
+      "deal": "korting",
+      "name": "Rainforest Alliance bananen",
+      "until": "2027-01-10"
+    },
     "zalm": {
       "was": 599,
       "now": 599,
       "deal": "folder",
       "name": "NAUTICA Gerookte zalm",
       "until": "2027-01-03"
+    },
+    "komkommer": {
+      "was": 349,
+      "now": 349,
+      "deal": "korting",
+      "name": "Mini komkommers",
+      "until": "2027-01-10"
     }
   },
   "mcd": {
@@ -942,8 +991,8 @@
       "was": 349,
       "now": 300,
       "deal": "multipack",
-      "name": "PLUS Korenlanders Roomboter margrietjes",
-      "until": "2027-01-01"
+      "name": "PLUS Korenlanders Roomboter amandelpencees",
+      "until": "2027-01-02"
     },
     "yoghurt": {
       "was": 189,
@@ -957,14 +1006,14 @@
       "now": 200,
       "deal": "multipack",
       "name": "Plus Groene pesto",
-      "until": "2027-01-01"
+      "until": "2027-01-02"
     },
     "rijst": {
       "was": 1199,
       "now": 600,
       "deal": "1+1",
       "name": "Lucovitaal Rode gist rijst",
-      "until": "2027-01-01"
+      "until": "2027-01-02"
     },
     "spinazie": {
       "was": 195,
@@ -985,7 +1034,7 @@
       "now": 200,
       "deal": "multipack",
       "name": "PLUS Puur van smaak Kleintje Achterham",
-      "until": "2027-01-01"
+      "until": "2027-01-02"
     },
     "rookworst": {
       "was": 349,
@@ -1134,11 +1183,11 @@
       "until": "2027-01-02"
     },
     "boter": {
-      "was": 349,
-      "now": 349,
-      "deal": "folder",
-      "name": "Echte Boter Roomboter",
-      "until": "2027-01-01"
+      "was": 25,
+      "now": 25,
+      "deal": "multipack",
+      "name": "Versgebakken Roomboter Croissants",
+      "until": "2027-01-02"
     },
     "rijst": {
       "was": 105,
@@ -1166,7 +1215,7 @@
       "now": 399,
       "deal": "folder",
       "name": "Scharreleieren",
-      "until": "2026-12-30"
+      "until": "2027-01-02"
     },
     "ham": {
       "was": 269,
