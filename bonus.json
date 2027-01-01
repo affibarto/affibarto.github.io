@@ -1,9 +1,16 @@
 {
   "week": "28–3 jan 2027",
   "source": "PrijsProfeet",
-  "fetched": "2026-12-31",
+  "fetched": "2027-01-01",
   "note": "Folder/actie, automatisch. Geen kassaprijs.",
   "ah": {
+    "gehakt": {
+      "was": 549,
+      "now": 399,
+      "deal": "VOOR 3.99",
+      "name": "AH Rundergehakt",
+      "until": "2027-01-10"
+    },
     "pasta": {
       "was": 249,
       "now": 125,
@@ -26,18 +33,18 @@
       "until": "2027-01-03"
     },
     "kaas": {
-      "was": 299,
-      "now": 250,
-      "deal": "2 VOOR 5.00",
-      "name": "AH Cheddar geraspte kaas",
-      "until": "2027-01-03"
+      "was": 369,
+      "now": 275,
+      "deal": "2 voor 5.50",
+      "name": "AH Goudse belegen geraspte kaas 48+",
+      "until": "2027-01-10"
     },
     "boter": {
       "was": 499,
-      "now": 299,
-      "deal": "40% korting",
-      "name": "AH Roomboter appeltaartje",
-      "until": "2027-01-03"
+      "now": 250,
+      "deal": "2e gratis",
+      "name": "Becel Met roomboter smeerbaar",
+      "until": "2027-01-10"
     },
     "pesto": {
       "was": 299,
@@ -53,12 +60,26 @@
       "name": "Lucovitaal Rode gist rijst 3mg",
       "until": "2027-01-03"
     },
+    "wraps": {
+      "was": 329,
+      "now": 165,
+      "deal": "2e gratis",
+      "name": "Hak Mexicanez wraps",
+      "until": "2027-01-10"
+    },
     "spinazie": {
-      "was": 449,
-      "now": 350,
-      "deal": "2 voor 7.00",
-      "name": "AH Terra Pureersoep broccoli spinazie",
-      "until": "2027-01-03"
+      "was": 355,
+      "now": 177,
+      "deal": "2e gratis",
+      "name": "Hak Spinazie",
+      "until": "2027-01-10"
+    },
+    "brood": {
+      "was": 279,
+      "now": 199,
+      "deal": "VOOR 1.99",
+      "name": "AH Vloerbrood volkoren heel",
+      "until": "2027-01-10"
     },
     "paprika": {
       "was": 269,
@@ -88,6 +109,13 @@
       "name": "Unox Kiprookworst",
       "until": "2027-01-03"
     },
+    "beleg": {
+      "was": 379,
+      "now": 190,
+      "deal": "2e gratis",
+      "name": "Whole earth Crunchy 100% pindakaas",
+      "until": "2027-01-10"
+    },
     "fruit": {
       "was": 219,
       "now": 175,
@@ -103,11 +131,11 @@
       "until": "2027-01-03"
     },
     "komkommer": {
-      "was": 239,
-      "now": 167,
-      "deal": "3 VOOR 5.00",
-      "name": "AH Komkommer met partydip",
-      "until": "2027-01-03"
+      "was": 299,
+      "now": 190,
+      "deal": "2 voor 3.79",
+      "name": "Philadelphia Feta komkommer",
+      "until": "2027-01-10"
     },
     "champignon": {
       "was": 235,
@@ -117,10 +145,10 @@
       "until": "2027-01-03"
     },
     "linzen": {
-      "was": 499,
-      "now": 333,
-      "deal": "2 + 1 gratis",
-      "name": "Unox Pompoen rode linzensoep",
+      "was": 449,
+      "now": 350,
+      "deal": "2 voor 7.00",
+      "name": "AH Terra Pureersoep pompoen linzen",
       "until": "2027-01-03"
     }
   },
@@ -188,6 +216,13 @@
       "name": "Pindakaas",
       "until": "2027-01-10"
     },
+    "zalm": {
+      "was": 199,
+      "now": 149,
+      "deal": "25% korting",
+      "name": "Zalm-roomkaasrolletjes",
+      "until": "2027-01-03"
+    },
     "komkommer": {
       "was": 89,
       "now": 69,
@@ -212,12 +247,26 @@
       "name": "Macaroni-spaghetti of nasi-bami groenten",
       "until": "2027-01-03"
     },
+    "kip": {
+      "was": 300,
+      "now": 249,
+      "deal": "17% korting",
+      "name": "Coburgerham, roasted ham of kipfilet naturel",
+      "until": "2027-01-10"
+    },
     "aardappel": {
-      "was": 149,
-      "now": 100,
+      "was": 399,
+      "now": 299,
+      "deal": "25% korting",
+      "name": "Hollandse kruimige aardappelen",
+      "until": "2027-01-10"
+    },
+    "kaas": {
+      "was": 349,
+      "now": 175,
       "deal": "multipack",
-      "name": "Hollandse kruimige en/of vastkokende aardappelen",
-      "until": "2027-01-03"
+      "name": "Alle Melkan geraspte kaas",
+      "until": "2027-01-10"
     },
     "boter": {
       "was": 235,
@@ -232,6 +281,27 @@
       "deal": "14% korting",
       "name": "Alle verse wraps",
       "until": "2027-01-03"
+    },
+    "ham": {
+      "was": 175,
+      "now": 131,
+      "deal": "multipack",
+      "name": "Slagerskwaliteit grillworst, achterham en/of kipfilet flinterdun",
+      "until": "2027-01-10"
+    },
+    "rookworst": {
+      "was": 399,
+      "now": 200,
+      "deal": "multipack",
+      "name": "Ambachtelijke rookworst fijn en/of grof",
+      "until": "2027-01-10"
+    },
+    "champignon": {
+      "was": 875,
+      "now": 799,
+      "deal": "9% korting",
+      "name": "Gemarineerde biefstukpuntjes met champignons",
+      "until": "2027-01-10"
     }
   },
   "coop": {
@@ -393,6 +463,13 @@
       "name": "DekaVers Kipfilet flinterdun",
       "until": "2027-01-04"
     },
+    "boter": {
+      "was": 499,
+      "now": 399,
+      "deal": "20% korting",
+      "name": "Echte Boter Roomboter gezouten",
+      "until": "2027-01-04"
+    },
     "pesto": {
       "was": 229,
       "now": 175,
@@ -407,11 +484,25 @@
       "name": "Conimex Rijst noedels 2 mm",
       "until": "2027-01-04"
     },
+    "sla": {
+      "was": 155,
+      "now": 119,
+      "deal": "23% korting",
+      "name": "Ijsbergsla fijngesneden",
+      "until": "2027-01-04"
+    },
     "paprika": {
       "was": 329,
       "now": 199,
       "deal": "500 gram 1,99",
       "name": "Puntpaprika rood",
+      "until": "2027-01-04"
+    },
+    "ei": {
+      "was": 649,
+      "now": 499,
+      "deal": "23% korting",
+      "name": "Scharreleieren wit s/m 20 st.",
       "until": "2027-01-04"
     },
     "ham": {
@@ -433,6 +524,13 @@
       "now": 199,
       "deal": "per stuk 1,99",
       "name": "Johma Zalm salade",
+      "until": "2027-01-04"
+    },
+    "champignon": {
+      "was": 145,
+      "now": 99,
+      "deal": "32% korting",
+      "name": "Champignons gesneden wit",
       "until": "2027-01-04"
     }
   },
@@ -460,10 +558,17 @@
       "until": "2027-01-05"
     },
     "ui": {
-      "was": 89,
-      "now": 79,
-      "deal": "11% korting",
-      "name": "1 de Beste Uien",
+      "was": 269,
+      "now": 249,
+      "deal": "7% korting",
+      "name": "Knoflook uien solo",
+      "until": "2027-01-01"
+    },
+    "pesto": {
+      "was": 199,
+      "now": 169,
+      "deal": "15% korting",
+      "name": "Bits & Bites Pesto groen",
       "until": "2027-01-01"
     },
     "spinazie": {
@@ -499,7 +604,21 @@
       "now": 199,
       "deal": "48% korting",
       "name": "VLEESCHMEESTER Actie rookworst",
-      "until": "2027-01-05"
+      "until": "2027-01-01"
+    },
+    "hagelslag": {
+      "was": 375,
+      "now": 249,
+      "deal": "34% korting",
+      "name": "Venz Hagelslag melk",
+      "until": "2027-01-01"
+    },
+    "fruit": {
+      "was": 259,
+      "now": 249,
+      "deal": "4% korting",
+      "name": "Venz Hagelslag rimboe bananen split",
+      "until": "2027-01-01"
     },
     "zalm": {
       "was": 375,
@@ -589,12 +708,26 @@
       "name": "Macaroni-spaghetti of nasi-bami groenten",
       "until": "2027-01-03"
     },
+    "kip": {
+      "was": 300,
+      "now": 249,
+      "deal": "17% korting",
+      "name": "Coburgerham, roasted ham of kipfilet naturel",
+      "until": "2027-01-10"
+    },
     "aardappel": {
-      "was": 159,
-      "now": 100,
+      "was": 399,
+      "now": 299,
+      "deal": "25% korting",
+      "name": "Hollandse kruimige aardappelen",
+      "until": "2027-01-10"
+    },
+    "kaas": {
+      "was": 349,
+      "now": 175,
       "deal": "multipack",
-      "name": "Hollandse kruimige en/of vastkokende aardappelen",
-      "until": "2027-01-03"
+      "name": "Alle Melkan geraspte kaas",
+      "until": "2027-01-10"
     },
     "boter": {
       "was": 235,
@@ -609,6 +742,27 @@
       "deal": "14% korting",
       "name": "Alle verse wraps",
       "until": "2027-01-03"
+    },
+    "ham": {
+      "was": 175,
+      "now": 131,
+      "deal": "multipack",
+      "name": "Slagerskwaliteit grillworst, achterham en/of kipfilet flinterdun",
+      "until": "2027-01-10"
+    },
+    "rookworst": {
+      "was": 399,
+      "now": 200,
+      "deal": "multipack",
+      "name": "Ambachtelijke rookworst fijn en/of grof",
+      "until": "2027-01-10"
+    },
+    "champignon": {
+      "was": 875,
+      "now": 799,
+      "deal": "limited",
+      "name": "GEMARINEERDE BIEFSTUKPUNTJES MET CHAMPIGNONS",
+      "until": "2027-01-10"
     }
   },
   "hoogvliet": {
@@ -685,11 +839,11 @@
       "until": "2027-01-03"
     },
     "kip": {
-      "was": 499,
+      "was": 300,
       "now": 200,
-      "deal": "2+3 gratis",
-      "name": "Knorr Trattoria Pastagerecht Kipfilet Toscana 231 g",
-      "until": "2027-01-12"
+      "deal": "5 voor 10,00",
+      "name": "Jumbo Gourmet Mini Kipfilet 120 g",
+      "until": "2027-01-13"
     },
     "aardappel": {
       "was": 469,
@@ -720,11 +874,11 @@
       "until": "2027-01-03"
     },
     "boter": {
-      "was": 349,
-      "now": 175,
+      "was": 299,
+      "now": 150,
       "deal": "1+1 gratis",
-      "name": "Roomboter amandelstaaf 275g",
-      "until": "2026-12-31"
+      "name": "Jumbo Roomboter Amandelstaaf 250 g",
+      "until": "2027-01-10"
     },
     "pesto": {
       "was": 259,
@@ -823,7 +977,7 @@
       "was": 159,
       "now": 159,
       "deal": "korting",
-      "name": "CHEF SELECT Spinazie gewassen",
+      "name": "Spinazie gewassen",
       "until": "2027-01-10"
     },
     "sla": {
@@ -855,8 +1009,8 @@
       "until": "2027-01-03"
     },
     "fruit": {
-      "was": 115,
-      "now": 115,
+      "was": 119,
+      "now": 119,
       "deal": "korting",
       "name": "Rainforest Alliance bananen",
       "until": "2027-01-10"
@@ -891,12 +1045,26 @@
       "name": "Macaroni-spaghetti of nasi-bami groenten",
       "until": "2027-01-03"
     },
+    "kip": {
+      "was": 300,
+      "now": 249,
+      "deal": "17% korting",
+      "name": "Coburgerham, roasted ham of kipfilet naturel",
+      "until": "2027-01-10"
+    },
     "aardappel": {
-      "was": 159,
-      "now": 100,
+      "was": 409,
+      "now": 299,
+      "deal": "27% korting",
+      "name": "Hollandse kruimige aardappelen",
+      "until": "2027-01-10"
+    },
+    "kaas": {
+      "was": 355,
+      "now": 177,
       "deal": "multipack",
-      "name": "Hollandse kruimige en/of vastkokende aardappelen",
-      "until": "2027-01-03"
+      "name": "Alle Melkan geraspte kaas",
+      "until": "2027-01-10"
     },
     "boter": {
       "was": 235,
@@ -904,6 +1072,27 @@
       "deal": "multipack",
       "name": "Alledaags mini roomboter rozijnenbollen",
       "until": "2027-01-03"
+    },
+    "ham": {
+      "was": 179,
+      "now": 134,
+      "deal": "multipack",
+      "name": "Slagerskwaliteit grillworst, achterham en/of kipfilet flinterdun",
+      "until": "2027-01-10"
+    },
+    "rookworst": {
+      "was": 409,
+      "now": 204,
+      "deal": "multipack",
+      "name": "Ambachtelijke rookworst fijn en/of grof",
+      "until": "2027-01-10"
+    },
+    "champignon": {
+      "was": 875,
+      "now": 799,
+      "deal": "limited",
+      "name": "GEMARINEERDE BIEFSTUKPUNTJES MET CHAMPIGNONS",
+      "until": "2027-01-10"
     }
   },
   "nettorama": {
@@ -915,11 +1104,18 @@
       "until": "2027-01-03"
     },
     "pasta": {
-      "was": 125,
-      "now": 125,
+      "was": 270,
+      "now": 243,
+      "deal": "10% korting",
+      "name": "Grand'Italia spaghetti",
+      "until": "2027-01-10"
+    },
+    "kip": {
+      "was": 199,
+      "now": 199,
       "deal": "folder",
-      "name": "Macaroni/spaghetti of nasi/bami groente",
-      "until": "2027-01-03"
+      "name": "Stegeman alledag kipfilet gebraden of tuinkruiden",
+      "until": "2027-01-10"
     },
     "aardappel": {
       "was": 89,
@@ -928,6 +1124,13 @@
       "name": "Hutspot, boerenkool grof, andijvie fijn of Peka kruimige aardappelen",
       "until": "2027-01-03"
     },
+    "kaas": {
+      "was": 99,
+      "now": 99,
+      "deal": "folder",
+      "name": "Vergeer jong belegen geraspte kaas 45+",
+      "until": "2027-01-10"
+    },
     "boter": {
       "was": 25,
       "now": 25,
@@ -935,12 +1138,26 @@
       "name": "Roomboter croissants, tijgerbollen, petit pains wit of bruin of kaiserbroodjes",
       "until": "2027-01-03"
     },
+    "sla": {
+      "was": 89,
+      "now": 89,
+      "deal": "folder",
+      "name": "IJsbergsla",
+      "until": "2027-01-10"
+    },
     "paprika": {
-      "was": 167,
-      "now": 167,
-      "deal": "multipack",
-      "name": "Snackgroenten paprika, komkommer of tomaten",
-      "until": "2027-01-03"
+      "was": 438,
+      "now": 394,
+      "deal": "10% korting",
+      "name": "Snack a Jacks smokey barbecue paprika",
+      "until": "2027-01-10"
+    },
+    "beleg": {
+      "was": 149,
+      "now": 149,
+      "deal": "korting",
+      "name": "Calvé pindakaas regular of met stukjes pinda",
+      "until": "2027-01-10"
     },
     "komkommer": {
       "was": 167,
@@ -978,7 +1195,7 @@
       "now": 169,
       "deal": "multipack",
       "name": "Biologisch PLUS Kruimige aardappelen",
-      "until": "2027-01-02"
+      "until": "2027-01-07"
     },
     "ui": {
       "was": 299,
@@ -991,57 +1208,57 @@
       "was": 349,
       "now": 300,
       "deal": "multipack",
-      "name": "PLUS Korenlanders Roomboter amandelpencees",
-      "until": "2027-01-02"
+      "name": "PLUS Korenlanders Roomboter margrietjes",
+      "until": "2027-01-03"
     },
     "yoghurt": {
       "was": 189,
       "now": 179,
       "deal": "multipack",
       "name": "Almhof Roeryoghurt naturel",
-      "until": "2027-01-02"
+      "until": "2027-01-07"
     },
     "pesto": {
       "was": 329,
       "now": 200,
       "deal": "multipack",
       "name": "Plus Groene pesto",
-      "until": "2027-01-02"
+      "until": "2027-01-03"
     },
     "rijst": {
       "was": 1199,
       "now": 600,
       "deal": "1+1",
       "name": "Lucovitaal Rode gist rijst",
-      "until": "2027-01-02"
+      "until": "2027-01-03"
     },
     "spinazie": {
       "was": 195,
       "now": 149,
       "deal": "multipack",
       "name": "Plus Spinazie gewassen",
-      "until": "2027-01-02"
+      "until": "2027-01-07"
     },
     "paprika": {
-      "was": 349,
-      "now": 175,
-      "deal": "1+1",
-      "name": "Feestelijk PLUS Gourmet mini kipfiletlapje paprika",
-      "until": "2026-12-31"
+      "was": 249,
+      "now": 150,
+      "deal": "multipack",
+      "name": "Doritos Pure Paprika",
+      "until": "2027-01-07"
     },
     "ham": {
       "was": 209,
       "now": 200,
       "deal": "multipack",
       "name": "PLUS Puur van smaak Kleintje Achterham",
-      "until": "2027-01-02"
+      "until": "2027-01-03"
     },
     "rookworst": {
       "was": 349,
       "now": 262,
       "deal": "25% korting",
       "name": "Het Borrelhuys Rookworst bommetjes",
-      "until": "2027-01-02"
+      "until": "2027-01-07"
     },
     "beleg": {
       "was": 439,
@@ -1051,25 +1268,25 @@
       "until": "2027-01-07"
     },
     "zalm": {
-      "was": 415,
-      "now": 200,
-      "deal": "multipack",
-      "name": "Johma Zalm salade",
-      "until": "2026-12-31"
+      "was": 179,
+      "now": 119,
+      "deal": "1+1",
+      "name": "Sheba filets gevogelte en zalm",
+      "until": "2027-01-07"
     },
     "komkommer": {
       "was": 419,
       "now": 299,
       "deal": "multipack",
       "name": "Plus Salade Tomaat Komkommer",
-      "until": "2027-01-02"
+      "until": "2027-01-07"
     },
     "linzen": {
       "was": 599,
-      "now": 399,
-      "deal": "multipack",
-      "name": "Plus Puur Gemak Bolognesesaus van linzen",
-      "until": "2027-01-02"
+      "now": 300,
+      "deal": "50% korting",
+      "name": "Raw Organic Food Raw crackers linzen-hennep bio",
+      "until": "2027-01-07"
     }
   },
   "poiesz": {
@@ -1223,13 +1440,6 @@
       "deal": "26% korting",
       "name": "Versgesneden Slagerachterham of Fricandeau",
       "until": "2027-01-02"
-    },
-    "fruit": {
-      "was": 99,
-      "now": 99,
-      "deal": "folder",
-      "name": "Bananen",
-      "until": "2026-12-31"
     }
   }
 }
